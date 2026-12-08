@@ -1,103 +1,1311 @@
-import os, base64, io
-from PIL import Image
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sasikumar B | Digital Marketing Executive &amp; SEO Specialist</title>
+  <meta name="description" content="Portfolio of Sasikumar B — Digital Marketing Executive specializing in End-to-End SEO, Content Marketing, Local SEO, Google Ads, Meta Ads, and Analytics." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-primary: #ffffff;
+      --bg-secondary: #f8fafc;
+      --bg-card: #ffffff;
+      --text-primary: #0f172a;
+      --text-secondary: #475569;
+      --text-muted: #64748b;
+      --accent: #6d28d9;
+      --accent-dark: #5b21b6;
+      --accent-light: #ede9fe;
+      --accent-soft: #f5f3ff;
+      --border: #e2e8f0;
+      --shadow-sm: 0 1px 3px rgba(15, 23, 42, 0.05);
+      --shadow-md: 0 10px 25px -5px rgba(15, 23, 42, 0.07), 0 8px 10px -6px rgba(15, 23, 42, 0.04);
+      --shadow-lg: 0 20px 35px -10px rgba(109, 40, 217, 0.14);
+      --radius-sm: 8px;
+      --radius-md: 14px;
+      --radius-lg: 20px;
+      --transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+    }
 
-print("Files:", os.listdir("."))
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
 
-img = Image.open("watermarked_img_7197693774503729843.png").convert("RGB")
-max_dim = 600
-w, h = img.size
-if max(w, h) > max_dim:
-    scale = max_dim / max(w, h)
-    img = img.resize((int(w * scale), int(h * scale)), Image.Resampling.LANCZOS)
+    html {
+      scroll-behavior: smooth;
+    }
 
-buf = io.BytesIO()
-img.save(buf, format="JPEG", quality=88, optimize=True)
-b64_str = base64.b64encode(buf.getvalue()).decode("utf-8")
-data_uri = f"data:image/jpeg;base64,{b64_str}"
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--bg-primary);
+      color: var(--text-primary);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
 
-with open("sasikumar-portfolio-hero-v4.html", "r", encoding="utf-8") as f:
-    src_html = f.read()
+    h1, h2, h3, h4 {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      line-height: 1.25;
+      color: var(--text-primary);
+    }
 
-old_stage = """          <!-- Center Portrait Container -->
-          <div class="portrait-stage">
-            <div class="portrait-circle-bg">
-              <!-- Replace src="" with your image path e.g. src="sasikumar.jpg" and add style="display:block;" when hosting -->
-              <img id="heroPhoto" src="" alt="Sasikumar B" />
-              <div class="portrait-placeholder" id="heroPhotoPlaceholder">
-                <div class="monogram">SB</div>
-                <p>Sasikumar B</p>
-                <small>Click below to add your photo</small>
-              </div>
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1140px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Navigation */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(255, 255, 255, 0.9);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav-wrapper {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 72px;
+    }
+
+    .brand {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 800;
+      font-size: 1.25rem;
+      letter-spacing: -0.02em;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .brand-badge {
+      width: 34px;
+      height: 34px;
+      border-radius: 9px;
+      background: linear-gradient(135deg, var(--accent), #9333ea);
+      color: #fff;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.95rem;
+      font-weight: 800;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      font-size: 0.92rem;
+      font-weight: 500;
+      color: var(--text-secondary);
+      transition: var(--transition);
+    }
+
+    .nav-links a:hover {
+      color: var(--accent);
+    }
+
+    .nav-cta {
+      background: var(--accent);
+      color: #fff !important;
+      padding: 9px 18px;
+      border-radius: var(--radius-sm);
+      font-weight: 600 !important;
+      box-shadow: 0 4px 12px rgba(109, 40, 217, 0.22);
+    }
+
+    .nav-cta:hover {
+      background: var(--accent-dark);
+      transform: translateY(-1px);
+    }
+
+    .mobile-toggle {
+      display: none;
+      background: none;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 8px 10px;
+      cursor: pointer;
+      color: var(--text-primary);
+    }
+
+    /* Hero Section */
+    .hero {
+      padding: 88px 0 76px;
+      background: radial-gradient(circle at 85% 15%, var(--accent-soft) 0%, transparent 45%),
+                  radial-gradient(circle at 10% 85%, #f8fafc 0%, transparent 50%);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.35fr 0.85fr;
+      gap: 48px;
+      align-items: center;
+    }
+
+    .availability-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      border: 1px solid #ddd6fe;
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.84rem;
+      font-weight: 600;
+      margin-bottom: 20px;
+    }
+
+    .pulse-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #10b981;
+      box-shadow: 0 0 0 4px rgba(16, 185, 129, 0.2);
+    }
+
+    .hero h1 {
+      font-size: clamp(2.25rem, 4.2vw, 3.35rem);
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      margin-bottom: 16px;
+    }
+
+    .hero h1 span {
+      background: linear-gradient(135deg, var(--accent), #9333ea);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .hero-subtitle {
+      font-size: 1.15rem;
+      font-weight: 600;
+      color: var(--text-primary);
+      margin-bottom: 14px;
+    }
+
+    .hero-desc {
+      font-size: 1.02rem;
+      color: var(--text-secondary);
+      max-width: 620px;
+      margin-bottom: 30px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-bottom: 36px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 13px 24px;
+      border-radius: var(--radius-sm);
+      font-weight: 600;
+      font-size: 0.95rem;
+      transition: var(--transition);
+      cursor: pointer;
+      border: none;
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: #ffffff;
+      box-shadow: 0 8px 20px rgba(109, 40, 217, 0.24);
+    }
+
+    .btn-primary:hover {
+      background: var(--accent-dark);
+      transform: translateY(-2px);
+    }
+
+    .btn-outline {
+      background: #ffffff;
+      color: var(--text-primary);
+      border: 1px solid var(--border);
+    }
+
+    .btn-outline:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+      background: var(--accent-soft);
+    }
+
+    .hero-stats {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border);
+    }
+
+    .stat-item strong {
+      display: block;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 1.5rem;
+      font-weight: 800;
+      color: var(--text-primary);
+    }
+
+    .stat-item span {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+    }
+
+    /* Profile Card */
+    .profile-card {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 32px;
+      box-shadow: var(--shadow-lg);
+      position: relative;
+    }
+
+    .avatar-ring {
+      width: 96px;
+      height: 96px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--accent), #a855f7);
+      padding: 3px;
+      margin: 0 auto 18px;
+    }
+
+    .avatar-inner {
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      background: #ffffff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 2rem;
+      font-weight: 800;
+      color: var(--accent);
+    }
+
+    .profile-card h3 {
+      text-align: center;
+      font-size: 1.3rem;
+      margin-bottom: 4px;
+    }
+
+    .profile-role {
+      text-align: center;
+      color: var(--accent);
+      font-weight: 600;
+      font-size: 0.92rem;
+      margin-bottom: 22px;
+    }
+
+    .profile-meta {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      margin-bottom: 22px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+    }
+
+    .profile-meta li {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 0.9rem;
+      color: var(--text-secondary);
+      word-break: break-word;
+    }
+
+    .profile-meta svg {
+      flex-shrink: 0;
+      color: var(--accent);
+    }
+
+    .lang-badges {
+      display: flex;
+      gap: 8px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    .lang-badge {
+      font-size: 0.78rem;
+      font-weight: 600;
+      padding: 5px 11px;
+      border-radius: 6px;
+      background: var(--bg-secondary);
+      color: var(--text-secondary);
+      border: 1px solid var(--border);
+    }
+
+    /* Sections General */
+    section {
+      padding: 80px 0;
+    }
+
+    section.alt-bg {
+      background-color: var(--bg-secondary);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .section-header {
+      max-width: 680px;
+      margin-bottom: 48px;
+    }
+
+    .section-tag {
+      display: inline-block;
+      font-size: 0.8rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+      margin-bottom: 8px;
+    }
+
+    .section-header h2 {
+      font-size: clamp(1.75rem, 3vw, 2.3rem);
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      margin-bottom: 12px;
+    }
+
+    .section-header p {
+      color: var(--text-secondary);
+      font-size: 1.02rem;
+    }
+
+    /* Key Achievements Grid */
+    .achievements-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 22px;
+    }
+
+    .achievement-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 26px;
+      box-shadow: var(--shadow-sm);
+      transition: var(--transition);
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .achievement-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-md);
+      border-color: #c4b5fd;
+    }
+
+    .icon-box {
+      width: 44px;
+      height: 44px;
+      border-radius: 10px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .achievement-card h3 {
+      font-size: 1.08rem;
+      font-weight: 700;
+    }
+
+    .achievement-card p {
+      font-size: 0.93rem;
+      color: var(--text-secondary);
+    }
+
+    /* Experience Timeline */
+    .timeline {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      gap: 28px;
+    }
+
+    .exp-card {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 32px;
+      box-shadow: var(--shadow-sm);
+      position: relative;
+      border-left: 4px solid var(--accent);
+    }
+
+    .exp-top {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+
+    .exp-title {
+      font-size: 1.25rem;
+      font-weight: 800;
+      margin-bottom: 4px;
+    }
+
+    .exp-company {
+      font-size: 0.98rem;
+      font-weight: 600;
+      color: var(--accent);
+    }
+
+    .exp-meta-right {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 6px;
+    }
+
+    .date-pill {
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-weight: 600;
+      font-size: 0.84rem;
+      padding: 5px 12px;
+      border-radius: 999px;
+    }
+
+    .project-pill {
+      background: var(--bg-secondary);
+      color: var(--text-secondary);
+      border: 1px solid var(--border);
+      font-size: 0.82rem;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: 6px;
+    }
+
+    .exp-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 11px;
+    }
+
+    .exp-list li {
+      position: relative;
+      padding-left: 22px;
+      color: var(--text-secondary);
+      font-size: 0.96rem;
+    }
+
+    .exp-list li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 10px;
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--accent);
+    }
+
+    /* Skills Section */
+    .filter-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 28px;
+    }
+
+    .filter-btn {
+      padding: 8px 16px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: #ffffff;
+      color: var(--text-secondary);
+      font-size: 0.88rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: var(--transition);
+    }
+
+    .filter-btn:hover,
+    .filter-btn.active {
+      background: var(--accent);
+      color: #ffffff;
+      border-color: var(--accent);
+    }
+
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 22px;
+    }
+
+    .skill-group {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 26px;
+      box-shadow: var(--shadow-sm);
+      transition: var(--transition);
+    }
+
+    .skill-group.hidden {
+      display: none;
+    }
+
+    .skill-group h3 {
+      font-size: 1.08rem;
+      margin-bottom: 16px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .skill-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .skill-tag {
+      background: var(--bg-secondary);
+      border: 1px solid var(--border);
+      color: var(--text-primary);
+      padding: 6px 12px;
+      border-radius: 7px;
+      font-size: 0.85rem;
+      font-weight: 500;
+      transition: var(--transition);
+    }
+
+    .skill-tag:hover {
+      background: var(--accent-soft);
+      border-color: #c4b5fd;
+      color: var(--accent);
+    }
+
+    /* Tools Showcase */
+    .tools-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 20px;
+    }
+
+    .tool-card {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 24px;
+    }
+
+    .tool-card h4 {
+      font-size: 0.95rem;
+      color: var(--accent);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      margin-bottom: 14px;
+    }
+
+    .tool-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .tool-pill {
+      background: var(--accent-soft);
+      color: var(--accent-dark);
+      font-weight: 600;
+      font-size: 0.85rem;
+      padding: 6px 12px;
+      border-radius: 6px;
+    }
+
+    /* Education */
+    .edu-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 24px;
+    }
+
+    .edu-card {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 28px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .edu-year {
+      display: inline-block;
+      font-size: 0.83rem;
+      font-weight: 700;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 4px 11px;
+      border-radius: 6px;
+      margin-bottom: 12px;
+    }
+
+    .edu-card h3 {
+      font-size: 1.12rem;
+      margin-bottom: 6px;
+    }
+
+    .edu-card p {
+      color: var(--text-secondary);
+      font-size: 0.94rem;
+    }
+
+    /* Contact Section */
+    .contact-box {
+      background: linear-gradient(135deg, #1e1b4b 0%, #311068 100%);
+      color: #ffffff;
+      border-radius: var(--radius-lg);
+      padding: 52px 44px;
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 36px;
+      align-items: center;
+    }
+
+    .contact-box h2 {
+      color: #ffffff;
+      font-size: clamp(1.7rem, 3vw, 2.25rem);
+      margin-bottom: 12px;
+    }
+
+    .contact-box p {
+      color: #cbd5e1;
+      margin-bottom: 24px;
+      font-size: 1rem;
+    }
+
+    .contact-details {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .contact-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      padding: 14px 18px;
+      border-radius: var(--radius-sm);
+      font-size: 0.93rem;
+    }
+
+    .contact-item-left {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      color: #f8fafc;
+    }
+
+    .copy-btn {
+      background: rgba(255, 255, 255, 0.16);
+      color: #ffffff;
+      border: none;
+      padding: 6px 12px;
+      border-radius: 6px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: var(--transition);
+    }
+
+    .copy-btn:hover {
+      background: #ffffff;
+      color: var(--accent);
+    }
+
+    footer {
+      padding: 32px 0;
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 0.88rem;
+      border-top: 1px solid var(--border);
+    }
+
+    /* Responsive */
+    @media (max-width: 900px) {
+      .hero-grid,
+      .contact-box {
+        grid-template-columns: 1fr;
+      }
+
+      .exp-meta-right {
+        align-items: flex-start;
+      }
+    }
+
+    @media (max-width: 720px) {
+      .nav-links {
+        display: none;
+        position: absolute;
+        top: 72px;
+        left: 0;
+        right: 0;
+        background: #ffffff;
+        flex-direction: column;
+        padding: 20px 24px;
+        border-bottom: 1px solid var(--border);
+        gap: 16px;
+      }
+
+      .nav-links.open {
+        display: flex;
+      }
+
+      .mobile-toggle {
+        display: inline-flex;
+      }
+
+      .hero {
+        padding: 56px 0;
+      }
+
+      .hero-stats {
+        grid-template-columns: 1fr;
+        gap: 14px;
+      }
+
+      .contact-box {
+        padding: 34px 24px;
+      }
+    }
+
+    @media print {
+      header, .filter-tabs, .copy-btn, .hero-actions {
+        display: none !important;
+      }
+      body {
+        font-size: 12pt;
+      }
+      section {
+        padding: 28px 0;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="container nav-wrapper">
+      <a href="#" class="brand">
+        <span class="brand-badge">SB</span>
+        <span>Sasikumar B</span>
+      </a>
+      <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle Menu">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#achievements">Impact</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#tools">Tools</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#contact" class="nav-cta">Hire / Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <div class="availability-pill">
+          <span class="pulse-dot"></span>
+          Open to Digital Marketing &amp; SEO Opportunities
+        </div>
+        <h1>Driving Organic Growth &amp; <span>Search Visibility</span></h1>
+        <p class="hero-subtitle">Sasikumar B — Digital Marketing Executive | MBA (Marketing &amp; Business Analytics)</p>
+        <p class="hero-desc">
+          Digital Marketing professional with 2 years of hands-on experience planning and executing end-to-end SEO, content marketing, local SEO, Google Business Profile optimization, and data-backed campaigns that convert search traffic into measurable business growth.
+        </p>
+        <div class="hero-actions">
+          <a href="#contact" class="btn btn-primary">
+            Get in Touch
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+              <polyline points="12 5 19 12 12 19"></polyline>
+            </svg>
+          </a>
+          <a href="https://linkedin.com/in/b-sasi-kumar" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+            LinkedIn Profile
+          </a>
+          <button onclick="window.print()" class="btn btn-outline">
+            Save as PDF
+          </button>
+        </div>
+        <div class="hero-stats">
+          <div class="stat-item">
+            <strong>2 Years</strong>
+            <span>Agency &amp; EdTech SEO Experience</span>
+          </div>
+          <div class="stat-item">
+            <strong>360° SEO</strong>
+            <span>On-Page, Off-Page, Technical &amp; Local</span>
+          </div>
+          <div class="stat-item">
+            <strong>15+ Tools</strong>
+            <span>GA4, GSC, SEMrush, Ahrefs &amp; AI Suite</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Profile Summary Card -->
+      <aside class="profile-card">
+        <div class="avatar-ring">
+          <div class="avatar-inner">SB</div>
+        </div>
+        <h3>SASIKUMAR B</h3>
+        <p class="profile-role">Digital Marketing Executive</p>
+        <ul class="profile-meta">
+          <li>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+              <polyline points="22,6 12,13 2,6"></polyline>
+            </svg>
+            <a href="mailto:sasibalu.b@gmail.com">sasibalu.b@gmail.com</a>
+          </li>
+          <li>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+            </svg>
+            <a href="tel:+918610407076">+91 86104 07076</a>
+          </li>
+          <li>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+              <rect x="2" y="9" width="4" height="12"></rect>
+              <circle cx="4" cy="4" r="2"></circle>
+            </svg>
+            <a href="https://linkedin.com/in/b-sasi-kumar" target="_blank" rel="noopener noreferrer">linkedin.com/in/b-sasi-kumar</a>
+          </li>
+          <li>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+              <circle cx="12" cy="10" r="3"></circle>
+            </svg>
+            <span>Tamil Nadu, India</span>
+          </li>
+        </ul>
+        <div class="lang-badges">
+          <span class="lang-badge">Tamil — Native</span>
+          <span class="lang-badge">English — Professional</span>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- Key Achievements -->
+  <section id="achievements">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Core Impact</span>
+        <h2>Key Achievements &amp; Highlights</h2>
+        <p>Proven track record executing organic search, local visibility, and high-converting content strategies across agency and EdTech projects.</p>
+      </div>
+
+      <div class="achievements-grid">
+        <div class="achievement-card">
+          <div class="icon-box">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+          </div>
+          <h3>End-to-End SEO Execution</h3>
+          <p>Managed comprehensive SEO lifecycles spanning On-Page, Off-Page, Technical, and Local SEO to strengthen search engine authority.</p>
+        </div>
+
+        <div class="achievement-card">
+          <div class="icon-box">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <polyline points="23 6 13.5 15.5 8.5 10.5 1 18"></polyline>
+              <polyline points="17 6 23 6 23 12"></polyline>
+            </svg>
+          </div>
+          <h3>Organic Visibility Growth</h3>
+          <p>Improved website rankings, impressions, and click-through rates through targeted keyword research and on-page content enhancements.</p>
+        </div>
+
+        <div class="achievement-card">
+          <div class="icon-box">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+              <circle cx="12" cy="10" r="3"></circle>
+            </svg>
+          </div>
+          <h3>Local SEO &amp; GBP Mastery</h3>
+          <p>Optimized Google Business Profiles and built local citation ecosystems to capture high-intent regional search traffic.</p>
+        </div>
+
+        <div class="achievement-card">
+          <div class="icon-box">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+              <polyline points="14 2 14 8 20 8"></polyline>
+              <line x1="16" y1="13" x2="8" y2="13"></line>
+              <line x1="16" y1="17" x2="8" y2="17"></line>
+            </svg>
+          </div>
+          <h3>Multi-Format Content Assets</h3>
+          <p>Produced SEO-optimized blogs, landing pages, press releases, and LinkedIn newsletters tailored to user search intent.</p>
+        </div>
+
+        <div class="achievement-card">
+          <div class="icon-box">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <line x1="18" y1="20" x2="18" y2="10"></line>
+              <line x1="12" y1="20" x2="12" y2="4"></line>
+              <line x1="6" y1="20" x2="6" y2="14"></line>
+            </svg>
+          </div>
+          <h3>Data-Driven Performance Tracking</h3>
+          <p>Monitored keyword movements, organic traffic, and user engagement via GA4, Google Search Console, and SE Ranking.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience -->
+  <section id="experience" class="alt-bg">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Career Journey</span>
+        <h2>Professional Experience</h2>
+        <p>Progressive digital marketing experience delivering full-funnel SEO and content growth at Eflot Digital Marketing Agency.</p>
+      </div>
+
+      <div class="timeline">
+        <!-- Role 1 -->
+        <article class="exp-card">
+          <div class="exp-top">
+            <div>
+              <h3 class="exp-title">Digital Marketing Executive</h3>
+              <p class="exp-company">Eflot — Digital Marketing Agency</p>
             </div>
-            <label for="photoPicker" class="photo-upload-chip" id="photoChipLabel">
-              📷 Add Your Photo
-            </label>
-            <input type="file" id="photoPicker" accept="image/*" style="display:none;" />
-          </div>"""
-
-new_stage = f"""          <!-- Center Portrait Container with Embedded Portrait -->
-          <div class="portrait-stage">
-            <div class="portrait-circle-bg" style="border: 4px solid #ffffff; box-shadow: 0 24px 50px -12px rgba(109, 40, 217, 0.24);">
-              <img id="heroPhoto" src="{data_uri}" alt="Sasikumar B — Digital Marketing Executive" style="display:block; width:100%; height:100%; object-fit:cover; object-position:center 10%;" />
+            <div class="exp-meta-right">
+              <span class="date-pill">May 2025 – July 2026</span>
+              <span class="project-pill">Project: Eflot</span>
             </div>
-          </div>"""
+          </div>
+          <ul class="exp-list">
+            <li>Planned and executed end-to-end SEO strategies—covering On-Page, Off-Page, Technical, and Local SEO—to elevate organic rankings and brand visibility.</li>
+            <li>Conducted comprehensive keyword research, technical SEO audits, website optimization, content enhancements, and competitor gap analysis.</li>
+            <li>Managed high-authority backlink acquisition, Google Business Profile optimization, local citations, press releases, and LinkedIn newsletters.</li>
+            <li>Tracked keyword rankings, impressions, clicks, CTR, and organic traffic growth using Google Analytics 4 (GA4), Google Search Console, and SE Ranking.</li>
+            <li>Collaborated cross-functionally with content writers and web developers to implement technical SEO best practices and enhance user experience.</li>
+          </ul>
+        </article>
 
-assert old_stage in src_html, "old_stage not found"
-final_html = src_html.replace(old_stage, new_stage)
-
-with open("sasikumar-portfolio-v6.html", "w", encoding="utf-8") as f:
-    f.write(final_html)
-import os
-print(os.listdir("."))
-import base64, io
-from PIL import Image
-
-img = Image.open("input_file_2.png").convert("RGB")
-print("input_file_2.png size:", img.size)
-
-max_dim = 600
-w, h = img.size
-if max(w, h) > max_dim:
-    scale = max_dim / max(w, h)
-    img = img.resize((int(w * scale), int(h * scale)), Image.Resampling.LANCZOS)
-
-buf = io.BytesIO()
-img.save(buf, format="JPEG", quality=88, optimize=True)
-b64_str = base64.b64encode(buf.getvalue()).decode("utf-8")
-data_uri = f"data:image/jpeg;base64,{b64_str}"
-
-with open("sasikumar-portfolio-hero-v4.html", "r", encoding="utf-8") as f:
-    src_html = f.read()
-
-old_stage = """          <!-- Center Portrait Container -->
-          <div class="portrait-stage">
-            <div class="portrait-circle-bg">
-              <!-- Replace src="" with your image path e.g. src="sasikumar.jpg" and add style="display:block;" when hosting -->
-              <img id="heroPhoto" src="" alt="Sasikumar B" />
-              <div class="portrait-placeholder" id="heroPhotoPlaceholder">
-                <div class="monogram">SB</div>
-                <p>Sasikumar B</p>
-                <small>Click below to add your photo</small>
-              </div>
+        <!-- Role 2 -->
+        <article class="exp-card">
+          <div class="exp-top">
+            <div>
+              <h3 class="exp-title">Digital Marketing Intern</h3>
+              <p class="exp-company">Eflot — Digital Marketing Agency</p>
             </div>
-            <label for="photoPicker" class="photo-upload-chip" id="photoChipLabel">
-              📷 Add Your Photo
-            </label>
-            <input type="file" id="photoPicker" accept="image/*" style="display:none;" />
-          </div>"""
-
-new_stage = f"""          <!-- Center Portrait Container with Embedded Portrait -->
-          <div class="portrait-stage">
-            <div class="portrait-circle-bg" style="border: 4px solid #ffffff; box-shadow: 0 24px 50px -12px rgba(109, 40, 217, 0.24);">
-              <img id="heroPhoto" src="{data_uri}" alt="Sasikumar B — Digital Marketing Executive" style="display:block; width:100%; height:100%; object-fit:cover; object-position:center 10%;" />
+            <div class="exp-meta-right">
+              <span class="date-pill">August 2024 – April 2025</span>
+              <span class="project-pill">Project: Skillfloor (EdTech Platform)</span>
             </div>
-          </div>"""
+          </div>
+          <ul class="exp-list">
+            <li>Applied core SEO methodologies across live EdTech campaigns, executing keyword research, On-Page SEO, and Off-Page link-building workflows.</li>
+            <li>Optimized course pages and conversion landing pages using strategic title tags, meta descriptions, internal linking architecture, image alt/compression optimization, and content refinement.</li>
+            <li>Built domain authority through targeted directory submissions, social bookmarking, profile creation, and guest/blog submissions.</li>
+            <li>Performed competitor benchmarking and keyword opportunity analysis to strengthen organic search positioning for Skillfloor programs.</li>
+            <li>Monitored site health and organic traffic metrics using Google Search Console and Google Analytics to support ongoing growth initiatives.</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
 
-assert old_stage in src_html, "old_stage not found"
-final_html = src_html.replace(old_stage, new_stage)
+  <!-- Skills -->
+  <section id="skills">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Capabilities</span>
+        <h2>Professional Skills</h2>
+        <p>Filter by marketing discipline to explore core competencies across organic search, paid media, content, and analytics.</p>
+      </div>
 
-with open("sasikumar-portfolio-v6.html", "w", encoding="utf-8") as f:
-    f.write(final_html)
+      <div class="filter-tabs" role="tablist">
+        <button class="filter-btn active" data-filter="all">All Skills</button>
+        <button class="filter-btn" data-filter="seo">SEO &amp; Local</button>
+        <button class="filter-btn" data-filter="content">Content Marketing</button>
+        <button class="filter-btn" data-filter="paid-social">Paid &amp; Social</button>
+        <button class="filter-btn" data-filter="analytics-web">Analytics &amp; Web</button>
+      </div>
 
-print("Saved sasikumar-portfolio-v6.html successfully. Length:", len(final_html))
-print("Saved sasikumar-portfolio-v6.html successfully. Length:", len(final_html))
+      <div class="skills-grid">
+        <div class="skill-group" data-category="seo">
+          <h3>Search Engine Optimization (SEO)</h3>
+          <div class="skill-tags">
+            <span class="skill-tag">Search Engine Optimization</span>
+            <span class="skill-tag">On-Page SEO</span>
+            <span class="skill-tag">Off-Page SEO</span>
+            <span class="skill-tag">Technical SEO</span>
+            <span class="skill-tag">Local SEO</span>
+            <span class="skill-tag">Keyword Research</span>
+            <span class="skill-tag">Competitor Analysis</span>
+            <span class="skill-tag">Website Audits</span>
+            <span class="skill-tag">Link Building</span>
+            <span class="skill-tag">Google Business Profile Optimization</span>
+          </div>
+        </div>
+
+        <div class="skill-group" data-category="content">
+          <h3>Content Marketing</h3>
+          <div class="skill-tags">
+            <span class="skill-tag">SEO Content Writing</span>
+            <span class="skill-tag">Blog Writing</span>
+            <span class="skill-tag">Landing Page Optimization</span>
+            <span class="skill-tag">Press Release Writing</span>
+            <span class="skill-tag">LinkedIn Newsletters</span>
+          </div>
+        </div>
+
+        <div class="skill-group" data-category="paid-social">
+          <h3>Social Media &amp; Performance Marketing</h3>
+          <div class="skill-tags">
+            <span class="skill-tag">Google Ads</span>
+            <span class="skill-tag">Meta Ads</span>
+            <span class="skill-tag">Meta Business Suite</span>
+            <span class="skill-tag">Content Calendar Planning</span>
+            <span class="skill-tag">Content Curation</span>
+            <span class="skill-tag">Social Media Posting</span>
+            <span class="skill-tag">Social Media Campaign Management</span>
+          </div>
+        </div>
+
+        <div class="skill-group" data-category="analytics-web">
+          <h3>Analytics, Reporting &amp; Web CMS</h3>
+          <div class="skill-tags">
+            <span class="skill-tag">Google Analytics 4 (GA4)</span>
+            <span class="skill-tag">Google Search Console</span>
+            <span class="skill-tag">SEO Performance Reporting</span>
+            <span class="skill-tag">Keyword Tracking</span>
+            <span class="skill-tag">Traffic Analysis</span>
+            <span class="skill-tag">WordPress</span>
+            <span class="skill-tag">Basic Website Management</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Tools -->
+  <section id="tools" class="alt-bg">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Tech Stack</span>
+        <h2>Marketing, SEO &amp; AI Tools</h2>
+        <p>Industry-standard auditing platforms, analytics suites, CMS tools, and AI workflows used daily.</p>
+      </div>
+
+      <div class="tools-grid">
+        <div class="tool-card">
+          <h4>SEO &amp; Analytics</h4>
+          <div class="tool-list">
+            <span class="tool-pill">SE Ranking</span>
+            <span class="tool-pill">SEMrush</span>
+            <span class="tool-pill">Ahrefs</span>
+            <span class="tool-pill">Moz</span>
+            <span class="tool-pill">Screaming Frog</span>
+            <span class="tool-pill">Google Analytics 4</span>
+            <span class="tool-pill">Google Search Console</span>
+          </div>
+        </div>
+
+        <div class="tool-card">
+          <h4>AI Productivity Suite</h4>
+          <div class="tool-list">
+            <span class="tool-pill">ChatGPT</span>
+            <span class="tool-pill">Claude</span>
+            <span class="tool-pill">Gemini</span>
+          </div>
+        </div>
+
+        <div class="tool-card">
+          <h4>CMS &amp; Web</h4>
+          <div class="tool-list">
+            <span class="tool-pill">WordPress</span>
+            <span class="tool-pill">Meta Business Suite</span>
+          </div>
+        </div>
+
+        <div class="tool-card">
+          <h4>Creative &amp; Design</h4>
+          <div class="tool-list">
+            <span class="tool-pill">Canva</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Education -->
+  <section id="education">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Academic Background</span>
+        <h2>Education</h2>
+        <p>Business analytics and commerce foundation supporting data-driven digital marketing decisions.</p>
+      </div>
+
+      <div class="edu-grid">
+        <div class="edu-card">
+          <span class="edu-year">2022 – 2024</span>
+          <h3>Master of Business Administration (MBA)</h3>
+          <p><strong>Specialization:</strong> Marketing &amp; Business Analytics</p>
+          <p>Sri Ramakrishna Engineering College, Coimbatore</p>
+        </div>
+
+        <div class="edu-card">
+          <span class="edu-year">2019 – 2022</span>
+          <h3>Bachelor of Commerce (B.Com)</h3>
+          <p><strong>Specialization:</strong> Computer Applications</p>
+          <p>K.S. Rangasamy College of Arts and Science, Tiruchengode</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <div class="container">
+      <div class="contact-box">
+        <div>
+          <h2>Let’s Grow Your Search Presence</h2>
+          <p>Looking for a results-driven Digital Marketing Executive for SEO, content strategy, or campaign management? Reach out directly via email, phone, or LinkedIn.</p>
+          <a href="mailto:sasibalu.b@gmail.com" class="btn btn-primary" style="background:#ffffff; color:#5b21b6;">
+            Send an Email
+          </a>
+        </div>
+
+        <div class="contact-details">
+          <div class="contact-item">
+            <div class="contact-item-left">
+              <span><strong>Email:</strong> sasibalu.b@gmail.com</span>
+            </div>
+            <button class="copy-btn" data-copy="sasibalu.b@gmail.com">Copy</button>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-item-left">
+              <span><strong>Phone:</strong> +91 8610407076</span>
+            </div>
+            <button class="copy-btn" data-copy="8610407076">Copy</button>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-item-left">
+              <span><strong>LinkedIn:</strong> linkedin.com/in/b-sasi-kumar</span>
+            </div>
+            <a href="https://linkedin.com/in/b-sasi-kumar" target="_blank" rel="noopener noreferrer" class="copy-btn">Open</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2026 Sasikumar B. All rights reserved. | Digital Marketing Executive Portfolio</p>
+    </div>
+  </footer>
+
+  <script>
+    // Mobile menu toggle
+    const mobileToggle = document.getElementById('mobileToggle');
+    const navLinks = document.getElementById('navLinks');
+
+    mobileToggle.addEventListener('click', () => {
+      navLinks.classList.toggle('open');
+    });
+
+    navLinks.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => navLinks.classList.remove('open'));
+    });
+
+    // Skills category filtering
+    const filterButtons = document.querySelectorAll('.filter-btn');
+    const skillGroups = document.querySelectorAll('.skill-group');
+
+    filterButtons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        filterButtons.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+
+        const filter = btn.getAttribute('data-filter');
+        skillGroups.forEach(group => {
+          if (filter === 'all' || group.getAttribute('data-category') === filter) {
+            group.classList.remove('hidden');
+          } else {
+            group.classList.add('hidden');
+          }
+        });
+      });
+    });
+
+    // Copy to clipboard buttons
+    document.querySelectorAll('.copy-btn[data-copy]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const text = btn.getAttribute('data-copy');
+        navigator.clipboard.writeText(text).then(() => {
+          const original = btn.textContent;
+          btn.textContent = 'Copied!';
+          setTimeout(() => {
+            btn.textContent = original;
+          }, 1800);
+        });
+      });
+    });
+  </script>
+</body>
+</html>
