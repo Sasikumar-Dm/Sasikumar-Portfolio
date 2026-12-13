@@ -1,1311 +1,1806 @@
-<html lang="en">
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Sasikumar B | Digital Marketing Executive &amp; SEO Specialist</title>
-  <meta name="description" content="Portfolio of Sasikumar B — Digital Marketing Executive specializing in End-to-End SEO, Content Marketing, Local SEO, Google Ads, Meta Ads, and Analytics." />
+  <title>Sasikumar B — Digital Marketing Executive & SEO Specialist</title>
+
+  <!-- Google Fonts: Plus Jakarta Sans & Inter -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              orange: '#F26522',
+              orangeHover: '#DC5514',
+              peach: '#FAF0EA',
+              peachLight: '#FDF6F2',
+              grayCard: '#F8F8F8',
+              grayWork: '#F3F3F3',
+              charcoal: '#1A1A1A',
+              muted: '#5A5A5A',
+              subtle: '#8A8A8A',
+            },
+          },
+          fontFamily: {
+            display: ['"Plus Jakarta Sans"', 'sans-serif'],
+            sans: ['"Inter"', 'sans-serif'],
+          },
+          boxShadow: {
+            soft: '0 8px 30px rgba(0, 0, 0, 0.04)',
+            cardHover: '0 14px 34px rgba(242, 101, 34, 0.12)',
+          },
+        },
+      },
+    };
+  </script>
+
   <style>
-    :root {
-      --bg-primary: #ffffff;
-      --bg-secondary: #f8fafc;
-      --bg-card: #ffffff;
-      --text-primary: #0f172a;
-      --text-secondary: #475569;
-      --text-muted: #64748b;
-      --accent: #6d28d9;
-      --accent-dark: #5b21b6;
-      --accent-light: #ede9fe;
-      --accent-soft: #f5f3ff;
-      --border: #e2e8f0;
-      --shadow-sm: 0 1px 3px rgba(15, 23, 42, 0.05);
-      --shadow-md: 0 10px 25px -5px rgba(15, 23, 42, 0.07), 0 8px 10px -6px rgba(15, 23, 42, 0.04);
-      --shadow-lg: 0 20px 35px -10px rgba(109, 40, 217, 0.14);
-      --radius-sm: 8px;
-      --radius-md: 14px;
-      --radius-lg: 20px;
-      --transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
-    }
-
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-    }
-
-    html {
-      scroll-behavior: smooth;
-    }
-
     body {
-      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
-      background-color: var(--bg-primary);
-      color: var(--text-primary);
-      line-height: 1.65;
-      -webkit-font-smoothing: antialiased;
+      font-family: 'Inter', sans-serif;
+      color: #1A1A1A;
+      background-color: #FFFFFF;
+      overflow-x: hidden;
     }
-
-    h1, h2, h3, h4 {
+    h1, h2, h3, .font-heading {
       font-family: 'Plus Jakarta Sans', sans-serif;
-      line-height: 1.25;
-      color: var(--text-primary);
     }
-
-    a {
-      text-decoration: none;
-      color: inherit;
-    }
-
-    .container {
-      width: 100%;
-      max-width: 1140px;
-      margin: 0 auto;
-      padding: 0 24px;
-    }
-
-    /* Navigation */
-    header {
-      position: sticky;
-      top: 0;
-      z-index: 100;
-      background: rgba(255, 255, 255, 0.9);
-      backdrop-filter: blur(12px);
-      border-bottom: 1px solid var(--border);
-    }
-
-    .nav-wrapper {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      height: 72px;
-    }
-
-    .brand {
-      font-family: 'Plus Jakarta Sans', sans-serif;
-      font-weight: 800;
-      font-size: 1.25rem;
-      letter-spacing: -0.02em;
-      display: flex;
-      align-items: center;
-      gap: 10px;
-    }
-
-    .brand-badge {
-      width: 34px;
-      height: 34px;
-      border-radius: 9px;
-      background: linear-gradient(135deg, var(--accent), #9333ea);
-      color: #fff;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 0.95rem;
-      font-weight: 800;
-    }
-
-    .nav-links {
-      display: flex;
-      align-items: center;
-      gap: 28px;
-      list-style: none;
-    }
-
-    .nav-links a {
-      font-size: 0.92rem;
-      font-weight: 500;
-      color: var(--text-secondary);
-      transition: var(--transition);
-    }
-
-    .nav-links a:hover {
-      color: var(--accent);
-    }
-
-    .nav-cta {
-      background: var(--accent);
-      color: #fff !important;
-      padding: 9px 18px;
-      border-radius: var(--radius-sm);
-      font-weight: 600 !important;
-      box-shadow: 0 4px 12px rgba(109, 40, 217, 0.22);
-    }
-
-    .nav-cta:hover {
-      background: var(--accent-dark);
-      transform: translateY(-1px);
-    }
-
-    .mobile-toggle {
-      display: none;
-      background: none;
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      padding: 8px 10px;
-      cursor: pointer;
-      color: var(--text-primary);
-    }
-
-    /* Hero Section */
-    .hero {
-      padding: 88px 0 76px;
-      background: radial-gradient(circle at 85% 15%, var(--accent-soft) 0%, transparent 45%),
-                  radial-gradient(circle at 10% 85%, #f8fafc 0%, transparent 50%);
-      border-bottom: 1px solid var(--border);
-    }
-
-    .hero-grid {
-      display: grid;
-      grid-template-columns: 1.35fr 0.85fr;
-      gap: 48px;
-      align-items: center;
-    }
-
-    .availability-pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      background: var(--accent-soft);
-      color: var(--accent);
-      border: 1px solid #ddd6fe;
-      padding: 6px 14px;
-      border-radius: 999px;
-      font-size: 0.84rem;
-      font-weight: 600;
-      margin-bottom: 20px;
-    }
-
-    .pulse-dot {
-      width: 8px;
-      height: 8px;
-      border-radius: 50%;
-      background: #10b981;
-      box-shadow: 0 0 0 4px rgba(16, 185, 129, 0.2);
-    }
-
-    .hero h1 {
-      font-size: clamp(2.25rem, 4.2vw, 3.35rem);
-      font-weight: 800;
-      letter-spacing: -0.03em;
-      margin-bottom: 16px;
-    }
-
-    .hero h1 span {
-      background: linear-gradient(135deg, var(--accent), #9333ea);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-    }
-
-    .hero-subtitle {
-      font-size: 1.15rem;
-      font-weight: 600;
-      color: var(--text-primary);
-      margin-bottom: 14px;
-    }
-
-    .hero-desc {
-      font-size: 1.02rem;
-      color: var(--text-secondary);
-      max-width: 620px;
-      margin-bottom: 30px;
-    }
-
-    .hero-actions {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 14px;
-      margin-bottom: 36px;
-    }
-
-    .btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 8px;
-      padding: 13px 24px;
-      border-radius: var(--radius-sm);
-      font-weight: 600;
-      font-size: 0.95rem;
-      transition: var(--transition);
-      cursor: pointer;
-      border: none;
-    }
-
-    .btn-primary {
-      background: var(--accent);
-      color: #ffffff;
-      box-shadow: 0 8px 20px rgba(109, 40, 217, 0.24);
-    }
-
-    .btn-primary:hover {
-      background: var(--accent-dark);
-      transform: translateY(-2px);
-    }
-
-    .btn-outline {
-      background: #ffffff;
-      color: var(--text-primary);
-      border: 1px solid var(--border);
-    }
-
-    .btn-outline:hover {
-      border-color: var(--accent);
-      color: var(--accent);
-      background: var(--accent-soft);
-    }
-
-    .hero-stats {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 18px;
-      padding-top: 24px;
-      border-top: 1px solid var(--border);
-    }
-
-    .stat-item strong {
-      display: block;
-      font-family: 'Plus Jakarta Sans', sans-serif;
-      font-size: 1.5rem;
-      font-weight: 800;
-      color: var(--text-primary);
-    }
-
-    .stat-item span {
-      font-size: 0.85rem;
-      color: var(--text-muted);
-    }
-
-    /* Profile Card */
-    .profile-card {
-      background: #ffffff;
-      border: 1px solid var(--border);
-      border-radius: var(--radius-lg);
-      padding: 32px;
-      box-shadow: var(--shadow-lg);
+    /* Hand-drawn subtle accent underline */
+    .accent-stroke {
       position: relative;
-    }
-
-    .avatar-ring {
-      width: 96px;
-      height: 96px;
-      border-radius: 50%;
-      background: linear-gradient(135deg, var(--accent), #a855f7);
-      padding: 3px;
-      margin: 0 auto 18px;
-    }
-
-    .avatar-inner {
-      width: 100%;
-      height: 100%;
-      border-radius: 50%;
-      background: #ffffff;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-family: 'Plus Jakarta Sans', sans-serif;
-      font-size: 2rem;
-      font-weight: 800;
-      color: var(--accent);
-    }
-
-    .profile-card h3 {
-      text-align: center;
-      font-size: 1.3rem;
-      margin-bottom: 4px;
-    }
-
-    .profile-role {
-      text-align: center;
-      color: var(--accent);
-      font-weight: 600;
-      font-size: 0.92rem;
-      margin-bottom: 22px;
-    }
-
-    .profile-meta {
-      list-style: none;
-      display: flex;
-      flex-direction: column;
-      gap: 12px;
-      margin-bottom: 22px;
-      padding-top: 18px;
-      border-top: 1px solid var(--border);
-    }
-
-    .profile-meta li {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      font-size: 0.9rem;
-      color: var(--text-secondary);
-      word-break: break-word;
-    }
-
-    .profile-meta svg {
-      flex-shrink: 0;
-      color: var(--accent);
-    }
-
-    .lang-badges {
-      display: flex;
-      gap: 8px;
-      justify-content: center;
-      flex-wrap: wrap;
-    }
-
-    .lang-badge {
-      font-size: 0.78rem;
-      font-weight: 600;
-      padding: 5px 11px;
-      border-radius: 6px;
-      background: var(--bg-secondary);
-      color: var(--text-secondary);
-      border: 1px solid var(--border);
-    }
-
-    /* Sections General */
-    section {
-      padding: 80px 0;
-    }
-
-    section.alt-bg {
-      background-color: var(--bg-secondary);
-      border-top: 1px solid var(--border);
-      border-bottom: 1px solid var(--border);
-    }
-
-    .section-header {
-      max-width: 680px;
-      margin-bottom: 48px;
-    }
-
-    .section-tag {
       display: inline-block;
-      font-size: 0.8rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-      color: var(--accent);
-      margin-bottom: 8px;
     }
-
-    .section-header h2 {
-      font-size: clamp(1.75rem, 3vw, 2.3rem);
-      font-weight: 800;
-      letter-spacing: -0.02em;
-      margin-bottom: 12px;
-    }
-
-    .section-header p {
-      color: var(--text-secondary);
-      font-size: 1.02rem;
-    }
-
-    /* Key Achievements Grid */
-    .achievements-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-      gap: 22px;
-    }
-
-    .achievement-card {
-      background: var(--bg-card);
-      border: 1px solid var(--border);
-      border-radius: var(--radius-md);
-      padding: 26px;
-      box-shadow: var(--shadow-sm);
-      transition: var(--transition);
-      display: flex;
-      flex-direction: column;
-      gap: 12px;
-    }
-
-    .achievement-card:hover {
-      transform: translateY(-4px);
-      box-shadow: var(--shadow-md);
-      border-color: #c4b5fd;
-    }
-
-    .icon-box {
-      width: 44px;
-      height: 44px;
-      border-radius: 10px;
-      background: var(--accent-soft);
-      color: var(--accent);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-    }
-
-    .achievement-card h3 {
-      font-size: 1.08rem;
-      font-weight: 700;
-    }
-
-    .achievement-card p {
-      font-size: 0.93rem;
-      color: var(--text-secondary);
-    }
-
-    /* Experience Timeline */
-    .timeline {
-      position: relative;
-      display: flex;
-      flex-direction: column;
-      gap: 28px;
-    }
-
-    .exp-card {
-      background: #ffffff;
-      border: 1px solid var(--border);
-      border-radius: var(--radius-md);
-      padding: 32px;
-      box-shadow: var(--shadow-sm);
-      position: relative;
-      border-left: 4px solid var(--accent);
-    }
-
-    .exp-top {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      align-items: flex-start;
-      gap: 12px;
-      margin-bottom: 18px;
-    }
-
-    .exp-title {
-      font-size: 1.25rem;
-      font-weight: 800;
-      margin-bottom: 4px;
-    }
-
-    .exp-company {
-      font-size: 0.98rem;
-      font-weight: 600;
-      color: var(--accent);
-    }
-
-    .exp-meta-right {
-      display: flex;
-      flex-direction: column;
-      align-items: flex-end;
-      gap: 6px;
-    }
-
-    .date-pill {
-      background: var(--accent-soft);
-      color: var(--accent);
-      font-weight: 600;
-      font-size: 0.84rem;
-      padding: 5px 12px;
-      border-radius: 999px;
-    }
-
-    .project-pill {
-      background: var(--bg-secondary);
-      color: var(--text-secondary);
-      border: 1px solid var(--border);
-      font-size: 0.82rem;
-      font-weight: 600;
-      padding: 4px 10px;
-      border-radius: 6px;
-    }
-
-    .exp-list {
-      list-style: none;
-      display: flex;
-      flex-direction: column;
-      gap: 11px;
-    }
-
-    .exp-list li {
-      position: relative;
-      padding-left: 22px;
-      color: var(--text-secondary);
-      font-size: 0.96rem;
-    }
-
-    .exp-list li::before {
-      content: "";
+    .accent-stroke::after {
+      content: '';
       position: absolute;
       left: 0;
-      top: 10px;
-      width: 7px;
-      height: 7px;
-      border-radius: 50%;
-      background: var(--accent);
-    }
-
-    /* Skills Section */
-    .filter-tabs {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-      margin-bottom: 28px;
-    }
-
-    .filter-btn {
-      padding: 8px 16px;
+      bottom: -6px;
+      width: 44px;
+      height: 3px;
+      background-color: #F26522;
       border-radius: 999px;
-      border: 1px solid var(--border);
-      background: #ffffff;
-      color: var(--text-secondary);
-      font-size: 0.88rem;
-      font-weight: 600;
-      cursor: pointer;
-      transition: var(--transition);
+      transform: rotate(-1.5deg);
     }
-
-    .filter-btn:hover,
-    .filter-btn.active {
-      background: var(--accent);
-      color: #ffffff;
-      border-color: var(--accent);
+    /* Custom scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
     }
-
-    .skills-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
-      gap: 22px;
+    ::-webkit-scrollbar-track {
+      background: #FFFFFF;
     }
-
-    .skill-group {
-      background: #ffffff;
-      border: 1px solid var(--border);
-      border-radius: var(--radius-md);
-      padding: 26px;
-      box-shadow: var(--shadow-sm);
-      transition: var(--transition);
+    ::-webkit-scrollbar-thumb {
+      background: #E2E2E2;
+      border-radius: 999px;
     }
-
-    .skill-group.hidden {
-      display: none;
-    }
-
-    .skill-group h3 {
-      font-size: 1.08rem;
-      margin-bottom: 16px;
-      display: flex;
-      align-items: center;
-      gap: 10px;
-    }
-
-    .skill-tags {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-    }
-
-    .skill-tag {
-      background: var(--bg-secondary);
-      border: 1px solid var(--border);
-      color: var(--text-primary);
-      padding: 6px 12px;
-      border-radius: 7px;
-      font-size: 0.85rem;
-      font-weight: 500;
-      transition: var(--transition);
-    }
-
-    .skill-tag:hover {
-      background: var(--accent-soft);
-      border-color: #c4b5fd;
-      color: var(--accent);
-    }
-
-    /* Tools Showcase */
-    .tools-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-      gap: 20px;
-    }
-
-    .tool-card {
-      background: #ffffff;
-      border: 1px solid var(--border);
-      border-radius: var(--radius-md);
-      padding: 24px;
-    }
-
-    .tool-card h4 {
-      font-size: 0.95rem;
-      color: var(--accent);
-      text-transform: uppercase;
-      letter-spacing: 0.05em;
-      margin-bottom: 14px;
-    }
-
-    .tool-list {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-    }
-
-    .tool-pill {
-      background: var(--accent-soft);
-      color: var(--accent-dark);
-      font-weight: 600;
-      font-size: 0.85rem;
-      padding: 6px 12px;
-      border-radius: 6px;
-    }
-
-    /* Education */
-    .edu-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
-      gap: 24px;
-    }
-
-    .edu-card {
-      background: #ffffff;
-      border: 1px solid var(--border);
-      border-radius: var(--radius-md);
-      padding: 28px;
-      box-shadow: var(--shadow-sm);
-    }
-
-    .edu-year {
-      display: inline-block;
-      font-size: 0.83rem;
-      font-weight: 700;
-      color: var(--accent);
-      background: var(--accent-soft);
-      padding: 4px 11px;
-      border-radius: 6px;
-      margin-bottom: 12px;
-    }
-
-    .edu-card h3 {
-      font-size: 1.12rem;
-      margin-bottom: 6px;
-    }
-
-    .edu-card p {
-      color: var(--text-secondary);
-      font-size: 0.94rem;
-    }
-
-    /* Contact Section */
-    .contact-box {
-      background: linear-gradient(135deg, #1e1b4b 0%, #311068 100%);
-      color: #ffffff;
-      border-radius: var(--radius-lg);
-      padding: 52px 44px;
-      display: grid;
-      grid-template-columns: 1.2fr 0.8fr;
-      gap: 36px;
-      align-items: center;
-    }
-
-    .contact-box h2 {
-      color: #ffffff;
-      font-size: clamp(1.7rem, 3vw, 2.25rem);
-      margin-bottom: 12px;
-    }
-
-    .contact-box p {
-      color: #cbd5e1;
-      margin-bottom: 24px;
-      font-size: 1rem;
-    }
-
-    .contact-details {
-      display: flex;
-      flex-direction: column;
-      gap: 14px;
-    }
-
-    .contact-item {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-      background: rgba(255, 255, 255, 0.08);
-      border: 1px solid rgba(255, 255, 255, 0.14);
-      padding: 14px 18px;
-      border-radius: var(--radius-sm);
-      font-size: 0.93rem;
-    }
-
-    .contact-item-left {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      color: #f8fafc;
-    }
-
-    .copy-btn {
-      background: rgba(255, 255, 255, 0.16);
-      color: #ffffff;
-      border: none;
-      padding: 6px 12px;
-      border-radius: 6px;
-      font-size: 0.8rem;
-      font-weight: 600;
-      cursor: pointer;
-      transition: var(--transition);
-    }
-
-    .copy-btn:hover {
-      background: #ffffff;
-      color: var(--accent);
-    }
-
-    footer {
-      padding: 32px 0;
-      text-align: center;
-      color: var(--text-muted);
-      font-size: 0.88rem;
-      border-top: 1px solid var(--border);
-    }
-
-    /* Responsive */
-    @media (max-width: 900px) {
-      .hero-grid,
-      .contact-box {
-        grid-template-columns: 1fr;
-      }
-
-      .exp-meta-right {
-        align-items: flex-start;
-      }
-    }
-
-    @media (max-width: 720px) {
-      .nav-links {
-        display: none;
-        position: absolute;
-        top: 72px;
-        left: 0;
-        right: 0;
-        background: #ffffff;
-        flex-direction: column;
-        padding: 20px 24px;
-        border-bottom: 1px solid var(--border);
-        gap: 16px;
-      }
-
-      .nav-links.open {
-        display: flex;
-      }
-
-      .mobile-toggle {
-        display: inline-flex;
-      }
-
-      .hero {
-        padding: 56px 0;
-      }
-
-      .hero-stats {
-        grid-template-columns: 1fr;
-        gap: 14px;
-      }
-
-      .contact-box {
-        padding: 34px 24px;
-      }
-    }
-
-    @media print {
-      header, .filter-tabs, .copy-btn, .hero-actions {
-        display: none !important;
-      }
-      body {
-        font-size: 12pt;
-      }
-      section {
-        padding: 28px 0;
-      }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #F26522;
     }
   </style>
 </head>
-<body>
+<body class="bg-white text-[#1A1A1A] antialiased selection:bg-[#F26522]/20 selection:text-[#F26522]">
 
-  <!-- Header -->
-  <header>
-    <div class="container nav-wrapper">
-      <a href="#" class="brand">
-        <span class="brand-badge">SB</span>
-        <span>Sasikumar B</span>
+  <!-- ==================== 1. NAVBAR ==================== -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-transparent transition-all duration-200" id="navbar">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8 h-20 flex items-center justify-between">
+      <!-- Left Logo: SB. -->
+      <a href="#home" class="font-heading text-2xl sm:text-[26px] font-extrabold tracking-tight text-[#1A1A1A] flex items-baseline select-none">
+        <span>S</span><span class="text-[#1A1A1A]">B</span><span class="text-[#F26522]">.</span>
       </a>
-      <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle Menu">
-        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-          <line x1="3" y1="6" x2="21" y2="6"></line>
-          <line x1="3" y1="12" x2="21" y2="12"></line>
-          <line x1="3" y1="18" x2="21" y2="18"></line>
-        </svg>
-      </button>
-      <ul class="nav-links" id="navLinks">
-        <li><a href="#achievements">Impact</a></li>
-        <li><a href="#experience">Experience</a></li>
-        <li><a href="#skills">Skills</a></li>
-        <li><a href="#tools">Tools</a></li>
-        <li><a href="#education">Education</a></li>
-        <li><a href="#contact" class="nav-cta">Hire / Contact</a></li>
-      </ul>
+
+      <!-- Center/Right Navigation Links (Desktop) -->
+      <nav class="hidden md:flex items-center space-x-8 text-[14px] font-medium">
+        <a href="#home" data-nav="home" class="nav-link relative py-1 text-[#F26522] font-semibold transition-colors">
+          Home
+          <span class="nav-indicator absolute left-0 -bottom-0.5 w-5 h-[2.5px] bg-[#F26522] rounded-full transition-all"></span>
+        </a>
+        <a href="#about" data-nav="about" class="nav-link relative py-1 text-[#1A1A1A] hover:text-[#F26522] transition-colors">
+          About
+          <span class="nav-indicator hidden absolute left-0 -bottom-0.5 w-5 h-[2.5px] bg-[#F26522] rounded-full transition-all"></span>
+        </a>
+        <a href="#skills" data-nav="skills" class="nav-link relative py-1 text-[#1A1A1A] hover:text-[#F26522] transition-colors">
+          Skills
+          <span class="nav-indicator hidden absolute left-0 -bottom-0.5 w-5 h-[2.5px] bg-[#F26522] rounded-full transition-all"></span>
+        </a>
+        <a href="#work" data-nav="work" class="nav-link relative py-1 text-[#1A1A1A] hover:text-[#F26522] transition-colors">
+          Work
+          <span class="nav-indicator hidden absolute left-0 -bottom-0.5 w-5 h-[2.5px] bg-[#F26522] rounded-full transition-all"></span>
+        </a>
+        <a href="#experience" data-nav="experience" class="nav-link relative py-1 text-[#1A1A1A] hover:text-[#F26522] transition-colors">
+          Experience
+          <span class="nav-indicator hidden absolute left-0 -bottom-0.5 w-5 h-[2.5px] bg-[#F26522] rounded-full transition-all"></span>
+        </a>
+        <a href="#contact" data-nav="contact" class="nav-link relative py-1 text-[#1A1A1A] hover:text-[#F26522] transition-colors">
+          Contact
+          <span class="nav-indicator hidden absolute left-0 -bottom-0.5 w-5 h-[2.5px] bg-[#F26522] rounded-full transition-all"></span>
+        </a>
+      </nav>
+
+      <!-- Right CTA Button + Mobile Hamburger -->
+      <div class="flex items-center gap-3">
+        <button
+          onclick="openContactModal()"
+          class="group inline-flex items-center gap-2 bg-[#1A1A1A] hover:bg-[#F26522] text-white text-[13px] sm:text-[14px] font-medium px-5 py-2.5 rounded-full transition-all duration-200 shadow-sm cursor-pointer"
+        >
+          <span>Let's Talk</span>
+          <svg class="w-3.5 h-3.5 text-[#F26522] group-hover:text-white group-hover:translate-x-0.5 transition-all" viewBox="0 0 16 16" fill="none">
+            <path d="M3.333 8h9.334M8.667 4l4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+
+        <!-- Mobile Menu Button -->
+        <button
+          id="mobile-menu-btn"
+          aria-label="Toggle Menu"
+          class="md:hidden p-2.5 rounded-xl border border-gray-200 text-[#1A1A1A] hover:border-[#F26522] hover:text-[#F26522] transition-colors"
+        >
+          <svg id="menu-icon-open" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/>
+          </svg>
+          <svg id="menu-icon-close" class="w-5 h-5 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown Navigation -->
+    <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-gray-100 px-6 py-5 space-y-3 shadow-lg">
+      <a href="#home" class="mobile-nav-link block py-2 text-[15px] font-semibold text-[#F26522]">Home</a>
+      <a href="#about" class="mobile-nav-link block py-2 text-[15px] font-medium text-[#1A1A1A] hover:text-[#F26522]">About</a>
+      <a href="#skills" class="mobile-nav-link block py-2 text-[15px] font-medium text-[#1A1A1A] hover:text-[#F26522]">Skills</a>
+      <a href="#work" class="mobile-nav-link block py-2 text-[15px] font-medium text-[#1A1A1A] hover:text-[#F26522]">Work</a>
+      <a href="#experience" class="mobile-nav-link block py-2 text-[15px] font-medium text-[#1A1A1A] hover:text-[#F26522]">Experience</a>
+      <a href="#contact" class="mobile-nav-link block py-2 text-[15px] font-medium text-[#1A1A1A] hover:text-[#F26522]">Contact</a>
     </div>
   </header>
 
-  <!-- Hero -->
-  <section class="hero">
-    <div class="container hero-grid">
-      <div>
-        <div class="availability-pill">
-          <span class="pulse-dot"></span>
-          Open to Digital Marketing &amp; SEO Opportunities
+  <main>
+    <!-- ==================== 2. HERO SECTION ==================== -->
+    <section id="home" class="pt-8 pb-16 sm:pt-12 sm:pb-24">
+      <div class="max-w-6xl mx-auto px-5 sm:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-8 items-center">
+          <!-- Left Column -->
+          <div class="lg:col-span-6 space-y-5">
+            <div class="inline-block">
+              <p class="text-[14px] sm:text-[15px] font-semibold text-[#1A1A1A] tracking-tight">
+                Hi, I'm
+              </p>
+              <div class="w-8 h-[2.5px] bg-[#F26522] rounded-full mt-1"></div>
+            </div>
+
+            <h1 class="font-heading text-[42px] sm:text-[54px] lg:text-[60px] font-extrabold leading-[1.08] tracking-tight text-[#1A1A1A]">
+              Sasikumar <span class="text-[#F26522]">B</span>
+            </h1>
+
+            <p class="text-[16px] sm:text-[18px] font-semibold text-[#4A4A4A]">
+              Digital Marketing Executive &amp; SEO Specialist
+            </p>
+
+            <p class="text-[15px] sm:text-[15.5px] leading-[1.75] text-[#5A5A5A] max-w-lg">
+              A Digital Marketing professional with 2 years of experience planning and executing data-driven SEO and digital marketing strategies to boost online visibility and business growth. From technical audits to high-converting content, I turn search insights into measurable results.
+            </p>
+
+            <!-- CTA Buttons -->
+            <div class="pt-3 flex flex-wrap items-center gap-4">
+              <a
+                href="#work"
+                class="inline-flex items-center justify-center gap-2.5 bg-[#F26522] hover:bg-[#DC5514] text-white text-[14px] font-semibold px-6 py-3.5 rounded-full transition-all duration-200 shadow-sm hover:shadow-md"
+              >
+                <span>View My Work</span>
+                <svg class="w-4 h-4" viewBox="0 0 16 16" fill="none">
+                  <path d="M3.333 8h9.334M8.667 4l4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </a>
+
+              <button
+                onclick="downloadCV()"
+                class="inline-flex items-center justify-center gap-2.5 bg-white hover:bg-[#FDF6F2] text-[#1A1A1A] border border-[#1A1A1A]/75 hover:border-[#F26522] text-[14px] font-semibold px-6 py-3.5 rounded-full transition-all duration-200 cursor-pointer"
+              >
+                <span>Download CV</span>
+                <svg class="w-4 h-4 text-[#F26522]" viewBox="0 0 16 16" fill="none">
+                  <path d="M8 2.667v8M4.667 7.333L8 10.667l3.333-3.334M2.667 13.333h10.666" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </button>
+            </div>
+          </div>
+
+          <!-- Right Column: Editorial Hand-Drawn Illustration (Marketer on Orange Beanbag with SEO Search Bar, Growth Chart & Megaphone) -->
+          <div class="lg:col-span-6 flex justify-center lg:justify-end">
+            <div class="w-full max-w-[500px]">
+              <svg viewBox="0 0 540 430" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full h-auto">
+                <!-- Floor Line -->
+                <line x1="25" y1="402" x2="515" y2="402" stroke="#1A1A1A" stroke-width="2.2" stroke-linecap="round"/>
+
+                <!-- Hanging Lamp -->
+                <line x1="168" y1="10" x2="168" y2="95" stroke="#1A1A1A" stroke-width="2" stroke-linecap="round"/>
+                <path d="M161 95H175V103H161V95Z" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="2"/>
+                <path d="M126 135C126 112 145 102 168 102C191 102 210 112 210 135H126Z" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="2.2" stroke-linejoin="round"/>
+                <!-- Warm Light Bulb & Glow Rays -->
+                <path d="M156 135C156 142 161 147 168 147C175 147 180 142 180 135H156Z" fill="#F26522" stroke="#1A1A1A" stroke-width="2"/>
+                <line x1="168" y1="153" x2="168" y2="161" stroke="#F26522" stroke-width="2" stroke-linecap="round"/>
+                <line x1="152" y1="149" x2="147" y2="156" stroke="#F26522" stroke-width="2" stroke-linecap="round"/>
+                <line x1="184" y1="149" x2="189" y2="156" stroke="#F26522" stroke-width="2" stroke-linecap="round"/>
+
+                <!-- Floating SEO Search Bar Card (Top Left) -->
+                <g transform="translate(24, 58)">
+                  <rect x="0" y="0" width="122" height="28" rx="14" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="1.9"/>
+                  <circle cx="17" cy="14" r="5" stroke="#F26522" stroke-width="1.8"/>
+                  <line x1="21" y1="18" x2="25" y2="22" stroke="#F26522" stroke-width="1.8" stroke-linecap="round"/>
+                  <line x1="33" y1="14" x2="86" y2="14" stroke="#1A1A1A" stroke-width="1.8" stroke-linecap="round"/>
+                  <rect x="93" y="8" width="21" height="12" rx="6" fill="#F26522"/>
+                </g>
+
+                <!-- Floating Organic Traffic Growth Chart Card (Top Center-Right) -->
+                <g transform="translate(226, 22)">
+                  <rect x="0" y="0" width="96" height="58" rx="10" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="1.9"/>
+                  <line x1="12" y1="45" x2="84" y2="45" stroke="#1A1A1A" stroke-width="1.5" stroke-linecap="round"/>
+                  <rect x="16" y="34" width="8" height="11" rx="1.5" fill="#FAF0EA" stroke="#1A1A1A" stroke-width="1.4"/>
+                  <rect x="30" y="27" width="8" height="18" rx="1.5" fill="#F26522" stroke="#1A1A1A" stroke-width="1.4"/>
+                  <rect x="44" y="30" width="8" height="15" rx="1.5" fill="#FAF0EA" stroke="#1A1A1A" stroke-width="1.4"/>
+                  <rect x="58" y="19" width="8" height="26" rx="1.5" fill="#F26522" stroke="#1A1A1A" stroke-width="1.4"/>
+                  <rect x="72" y="13" width="8" height="32" rx="1.5" fill="#1A1A1A"/>
+                  <path d="M18 26L34 18L48 22L62 12L76 8" stroke="#F26522" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                </g>
+
+                <!-- Floating Wall Shelf -->
+                <rect x="366" y="102" width="152" height="8" rx="3" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="2"/>
+                <path d="M384 110V121M500 110V121" stroke="#1A1A1A" stroke-width="2" stroke-linecap="round"/>
+
+                <!-- Books on Shelf -->
+                <rect x="382" y="54" width="14" height="48" rx="2" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="2"/>
+                <line x1="386" y1="64" x2="392" y2="64" stroke="#1A1A1A" stroke-width="1.6"/>
+                <rect x="396" y="46" width="16" height="56" rx="2" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="2"/>
+                <line x1="400" y1="58" x2="408" y2="58" stroke="#1A1A1A" stroke-width="1.6"/>
+                <path d="M412 52L426 49L435 100L421 102L412 52Z" fill="#F26522" stroke="#1A1A1A" stroke-width="2" stroke-linejoin="round"/>
+
+                <!-- Potted Plant on Shelf -->
+                <path d="M454 74H490L484 102H460L454 74Z" fill="#F26522" stroke="#1A1A1A" stroke-width="2" stroke-linejoin="round"/>
+                <rect x="451" y="69" width="42" height="6" rx="2" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="2"/>
+                <!-- Leaves -->
+                <path d="M472 69C472 52 460 44 452 46C454 57 464 64 472 69Z" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="2" stroke-linejoin="round"/>
+                <path d="M472 69C472 48 484 40 493 43C490 55 480 63 472 69Z" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="2" stroke-linejoin="round"/>
+                <path d="M472 69C468 48 470 34 474 28C479 36 479 52 472 69Z" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="2" stroke-linejoin="round"/>
+
+                <!-- Floating Marketing Megaphone Icon (Left of Beanbag) -->
+                <g transform="translate(36, 178) rotate(-12)">
+                  <path d="M12 18H22L38 8V38L22 28H12C9.8 28 8 26.2 8 24V22C8 19.8 9.8 18 12 18Z" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="2" stroke-linejoin="round"/>
+                  <path d="M22 18V28" stroke="#1A1A1A" stroke-width="1.8"/>
+                  <path d="M14 28L17 38H22L19 28" fill="#F26522" stroke="#1A1A1A" stroke-width="1.8" stroke-linejoin="round"/>
+                  <path d="M44 17C46.5 19.5 46.5 26.5 44 29" stroke="#F26522" stroke-width="2" stroke-linecap="round"/>
+                  <path d="M49 13C53 17.5 53 28.5 49 33" stroke="#F26522" stroke-width="2" stroke-linecap="round"/>
+                </g>
+
+                <!-- Large Orange Beanbag Chair (#F26522) -->
+                <path
+                  d="M275 182C325 162 405 170 436 226C465 278 468 352 426 392C405 403 330 403 255 401C185 399 135 385 130 340C125 292 182 218 275 182Z"
+                  fill="#F26522"
+                  stroke="#1A1A1A"
+                  stroke-width="2.4"
+                  stroke-linejoin="round"
+                />
+                <!-- Beanbag Crease Lines -->
+                <path d="M402 224C425 258 430 318 408 362" stroke="#1A1A1A" stroke-width="1.8" stroke-linecap="round"/>
+                <path d="M352 385C375 385 394 380 406 372" stroke="#1A1A1A" stroke-width="1.8" stroke-linecap="round"/>
+
+                <!-- Digital Marketer Character -->
+                <!-- Back Arm -->
+                <path d="M242 216L210 264L235 274" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+
+                <!-- White T-Shirt Torso -->
+                <path
+                  d="M245 196C262 186 296 184 316 198C334 211 344 248 338 282C312 292 262 292 236 278C232 246 234 206 245 196Z"
+                  fill="#FFFFFF"
+                  stroke="#1A1A1A"
+                  stroke-width="2.3"
+                  stroke-linejoin="round"
+                />
+
+                <!-- Black Pants & Legs -->
+                <path
+                  d="M242 276C275 284 318 283 336 280C336 300 315 316 286 320L215 325L188 386L158 375L186 294C192 280 212 274 242 276Z"
+                  fill="#1A1A1A"
+                  stroke="#1A1A1A"
+                  stroke-width="2.2"
+                  stroke-linejoin="round"
+                />
+                <!-- Front Leg Overlap -->
+                <path
+                  d="M214 294L154 296L122 374L92 363L126 274C133 260 152 256 175 258L246 266"
+                  fill="#1A1A1A"
+                  stroke="#1A1A1A"
+                  stroke-width="2.2"
+                  stroke-linejoin="round"
+                />
+                <!-- White Pant Cuffs -->
+                <path d="M90 364L124 376L120 385L86 373L90 364Z" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="2"/>
+                <path d="M156 376L190 388L186 397L152 385L156 376Z" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="2"/>
+
+                <!-- Sneakers -->
+                <!-- Left Sneaker -->
+                <path d="M86 373L118 385L118 398H56C56 388 68 383 82 382L86 373Z" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="2.2" stroke-linejoin="round"/>
+                <path d="M56 395H118V401H56V395Z" fill="#F26522" stroke="#1A1A1A" stroke-width="1.8"/>
+                <line x1="78" y1="382" x2="84" y2="387" stroke="#1A1A1A" stroke-width="1.8" stroke-linecap="round"/>
+
+                <!-- Right Sneaker -->
+                <path d="M152 385L184 396L184 401H124C124 392 135 388 148 387L152 385Z" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="2.2" stroke-linejoin="round"/>
+                <path d="M124 397H184V402H124V397Z" fill="#F26522" stroke="#1A1A1A" stroke-width="1.8"/>
+
+                <!-- Laptop on Lap with Analytics Rising Bars Emblem -->
+                <path d="M126 276H246" stroke="#1A1A1A" stroke-width="3" stroke-linecap="round"/>
+                <path d="M112 206C111 202 114 199 118 199H198C202 199 205 202 206 206L218 275H124L112 206Z" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="2.3" stroke-linejoin="round"/>
+                <!-- Analytics Emblem on Laptop Lid -->
+                <rect x="152" y="241" width="5" height="9" rx="1" fill="#F26522" stroke="#1A1A1A" stroke-width="1.3"/>
+                <rect x="160" y="235" width="5" height="15" rx="1" fill="#F26522" stroke="#1A1A1A" stroke-width="1.3"/>
+                <rect x="168" y="229" width="5" height="21" rx="1" fill="#1A1A1A"/>
+                <path d="M150 234L161 226L172 220" stroke="#F26522" stroke-width="1.8" stroke-linecap="round"/>
+
+                <!-- Front Right Arm & Hand Typing -->
+                <path
+                  d="M312 198C335 204 348 232 344 256C341 270 325 277 296 277H236"
+                  fill="#FFFFFF"
+                  stroke="#1A1A1A"
+                  stroke-width="2.3"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+                <!-- Sleeve Line -->
+                <path d="M306 238C318 242 332 242 344 238" stroke="#1A1A1A" stroke-width="2.2" stroke-linecap="round"/>
+                <!-- Hand -->
+                <path d="M236 270C226 270 220 274 220 277H242" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="2" stroke-linecap="round"/>
+
+                <!-- Neck & Head -->
+                <path d="M274 176V196H294V176" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="2.2"/>
+                <path
+                  d="M254 148C254 128 269 116 288 116C307 116 320 130 320 150C320 170 305 184 285 184C266 184 254 170 254 148Z"
+                  fill="#FFFFFF"
+                  stroke="#1A1A1A"
+                  stroke-width="2.3"
+                />
+                <!-- Curly Dark Hair -->
+                <path
+                  d="M254 145C248 136 250 120 262 114C266 102 282 96 296 102C312 98 328 108 329 124C337 132 334 148 322 154C320 144 314 136 306 135C298 134 292 140 282 138C272 136 262 138 254 145Z"
+                  fill="#1A1A1A"
+                  stroke="#1A1A1A"
+                  stroke-width="2"
+                  stroke-linejoin="round"
+                />
+                <!-- Ear -->
+                <path d="M312 148C318 148 321 153 319 159C317 164 312 164 309 161" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="2"/>
+
+                <!-- Glasses -->
+                <circle cx="264" cy="149" r="9" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="2"/>
+                <circle cx="286" cy="149" r="9" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="2"/>
+                <line x1="273" y1="149" x2="277" y2="149" stroke="#1A1A1A" stroke-width="2"/>
+                <line x1="295" y1="149" x2="310" y2="148" stroke="#1A1A1A" stroke-width="2"/>
+                <!-- Eyes & Smile -->
+                <circle cx="263" cy="149" r="2" fill="#1A1A1A"/>
+                <circle cx="285" cy="149" r="2" fill="#1A1A1A"/>
+                <path d="M270 156L267 162H273" stroke="#1A1A1A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M268 169C272 173 279 173 283 169" stroke="#1A1A1A" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </div>
+          </div>
         </div>
-        <h1>Driving Organic Growth &amp; <span>Search Visibility</span></h1>
-        <p class="hero-subtitle">Sasikumar B — Digital Marketing Executive | MBA (Marketing &amp; Business Analytics)</p>
-        <p class="hero-desc">
-          Digital Marketing professional with 2 years of hands-on experience planning and executing end-to-end SEO, content marketing, local SEO, Google Business Profile optimization, and data-backed campaigns that convert search traffic into measurable business growth.
-        </p>
-        <div class="hero-actions">
-          <a href="#contact" class="btn btn-primary">
-            Get in Touch
-            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
-              <line x1="5" y1="12" x2="19" y2="12"></line>
-              <polyline points="12 5 19 12 12 19"></polyline>
-            </svg>
-          </a>
-          <a href="https://linkedin.com/in/b-sasi-kumar" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
-            LinkedIn Profile
-          </a>
-          <button onclick="window.print()" class="btn btn-outline">
-            Save as PDF
+      </div>
+    </section>
+
+    <!-- ==================== 3. ABOUT ME SECTION ==================== -->
+    <section id="about" class="py-16 sm:py-24">
+      <div class="max-w-6xl mx-auto px-5 sm:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-12 items-center">
+          <!-- Left Column: Hand-drawn Illustration (Marketer by Window holding Orange Coffee Mug + Marketing Strategy Notebooks) -->
+          <div class="lg:col-span-5 flex justify-center">
+            <div class="w-full max-w-[380px]">
+              <svg viewBox="0 0 420 340" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full h-auto">
+                <!-- Window Frame & Clouds -->
+                <path d="M58 175V95C58 62 84 36 117 36C148 36 173 59 176 89" stroke="#1A1A1A" stroke-width="2" stroke-linecap="round"/>
+                <line x1="117" y1="36" x2="117" y2="165" stroke="#1A1A1A" stroke-width="1.8"/>
+                <line x1="58" y1="104" x2="175" y2="104" stroke="#1A1A1A" stroke-width="1.8"/>
+                <!-- Clouds outside window -->
+                <path d="M72 86C72 78 79 73 86 75C90 68 102 69 105 77C111 78 114 84 112 89H72V86Z" stroke="#1A1A1A" stroke-width="1.6" stroke-linejoin="round"/>
+                <path d="M68 148C68 142 74 138 80 140C84 134 94 135 97 142C102 143 105 148 102 152H68V148Z" stroke="#1A1A1A" stroke-width="1.6" stroke-linejoin="round"/>
+
+                <!-- Torso -->
+                <path
+                  d="M110 312C112 252 128 214 152 204C178 194 222 194 248 206C272 218 286 254 288 312"
+                  fill="#FFFFFF"
+                  stroke="#1A1A1A"
+                  stroke-width="2.3"
+                  stroke-linecap="round"
+                />
+                <!-- Sleeve Lines -->
+                <path d="M148 242L136 286" stroke="#1A1A1A" stroke-width="2" stroke-linecap="round"/>
+                <path d="M254 242L264 282" stroke="#1A1A1A" stroke-width="2" stroke-linecap="round"/>
+
+                <!-- Neck & Head -->
+                <path d="M188 176V202H212V176" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="2.2"/>
+                <path
+                  d="M170 142C170 120 186 106 206 106C226 106 240 120 240 142C240 164 225 180 205 180C184 180 170 164 170 142Z"
+                  fill="#FFFFFF"
+                  stroke="#1A1A1A"
+                  stroke-width="2.3"
+                />
+                <!-- Hair -->
+                <path
+                  d="M170 146C162 136 162 116 175 104C184 94 202 92 214 98C228 92 246 102 246 118C246 128 236 134 224 134C214 134 208 128 198 130C188 132 184 142 178 148L170 146Z"
+                  fill="#1A1A1A"
+                  stroke="#1A1A1A"
+                  stroke-width="2"
+                  stroke-linejoin="round"
+                />
+                <!-- Ear -->
+                <path d="M174 144C168 144 165 149 167 155C169 160 174 160 177 157" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="2"/>
+                <!-- Face Looking Right -->
+                <circle cx="216" cy="142" r="2.2" fill="#1A1A1A"/>
+                <circle cx="233" cy="142" r="2.2" fill="#1A1A1A"/>
+                <path d="M227 146L232 154H225" stroke="#1A1A1A" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M216 163C221 167 227 167 231 163" stroke="#1A1A1A" stroke-width="2" stroke-linecap="round"/>
+
+                <!-- Steam from Mug -->
+                <path d="M218 228C214 220 222 214 218 206" stroke="#F26522" stroke-width="1.8" stroke-linecap="round"/>
+                <path d="M230 226C226 218 234 212 230 204" stroke="#F26522" stroke-width="1.8" stroke-linecap="round"/>
+
+                <!-- Orange Coffee Mug (#F26522) -->
+                <rect x="208" y="236" width="32" height="36" rx="4" fill="#F26522" stroke="#1A1A1A" stroke-width="2.2"/>
+                <path d="M240 244H247C251 244 254 247 254 251V257C254 261 251 264 247 264H240" stroke="#1A1A1A" stroke-width="2.2" stroke-linecap="round"/>
+
+                <!-- Arm Holding Mug -->
+                <path
+                  d="M144 268C164 272 192 268 214 262"
+                  fill="#FFFFFF"
+                  stroke="#1A1A1A"
+                  stroke-width="2.3"
+                  stroke-linecap="round"
+                />
+                <path
+                  d="M142 292C172 296 202 288 222 274"
+                  fill="#FFFFFF"
+                  stroke="#1A1A1A"
+                  stroke-width="2.3"
+                  stroke-linecap="round"
+                />
+
+                <!-- Stack of Marketing Strategy Notebooks & Pen on Desk -->
+                <!-- Bottom Strategy Playbook -->
+                <rect x="276" y="294" width="96" height="18" rx="3" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="2.1"/>
+                <line x1="286" y1="300" x2="364" y2="300" stroke="#1A1A1A" stroke-width="1.4"/>
+                <line x1="286" y1="306" x2="364" y2="306" stroke="#1A1A1A" stroke-width="1.4"/>
+                <rect x="276" y="294" width="12" height="18" rx="2" fill="#F26522" stroke="#1A1A1A" stroke-width="2"/>
+
+                <!-- Middle SEO Playbook -->
+                <rect x="284" y="276" width="86" height="18" rx="3" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="2.1"/>
+                <line x1="294" y1="283" x2="362" y2="283" stroke="#1A1A1A" stroke-width="1.4"/>
+                <line x1="294" y1="289" x2="362" y2="289" stroke="#1A1A1A" stroke-width="1.4"/>
+
+                <!-- Top Strategy Notebook with Bookmark -->
+                <rect x="279" y="258" width="90" height="18" rx="3" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="2.1"/>
+                <rect x="279" y="258" width="12" height="18" rx="2" fill="#F26522" stroke="#1A1A1A" stroke-width="2"/>
+                <line x1="296" y1="265" x2="360" y2="265" stroke="#1A1A1A" stroke-width="1.4"/>
+                <line x1="296" y1="271" x2="360" y2="271" stroke="#1A1A1A" stroke-width="1.4"/>
+                <!-- Pen resting on top notebook -->
+                <line x1="302" y1="254" x2="354" y2="254" stroke="#1A1A1A" stroke-width="2.4" stroke-linecap="round"/>
+                <path d="M354 254L360 254" stroke="#F26522" stroke-width="2.4" stroke-linecap="round"/>
+
+                <!-- Desk Surface Line -->
+                <line x1="65" y1="312" x2="385" y2="312" stroke="#1A1A1A" stroke-width="2.3" stroke-linecap="round"/>
+              </svg>
+            </div>
+          </div>
+
+          <!-- Right Column: About Text & 2x3 Trait Grid -->
+          <div class="lg:col-span-7 space-y-6">
+            <div>
+              <h2 class="font-heading text-[28px] sm:text-[32px] font-bold text-[#1A1A1A] accent-stroke">
+                About Me
+              </h2>
+            </div>
+
+            <p class="text-[15px] sm:text-[16px] leading-[1.75] text-[#5A5A5A] pt-1 max-w-xl">
+              Passionate about creating data-backed, user-focused digital marketing strategies that drive sustainable organic growth. With an MBA in Marketing &amp; Business Analytics and 2 years of agency experience, I love combining technical SEO, content strategy, and performance analytics to scale brands online.
+            </p>
+
+            <!-- 2x3 Grid of Traits -->
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-x-6 gap-y-5 pt-2">
+              <!-- Trait 1: Data-Driven Strategist -->
+              <div class="flex items-center gap-3">
+                <span class="w-8 h-8 rounded-lg bg-[#FDF6F2] text-[#F26522] flex items-center justify-center shrink-0">
+                  <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M3 17l6-6 4 4 8-8M17 7h4v4"/>
+                  </svg>
+                </span>
+                <span class="text-[13.5px] font-semibold text-[#1A1A1A]">Data-Driven Strategist</span>
+              </div>
+
+              <!-- Trait 2: Detail Oriented -->
+              <div class="flex items-center gap-3">
+                <span class="w-8 h-8 rounded-lg bg-[#FDF6F2] text-[#F26522] flex items-center justify-center shrink-0">
+                  <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="12" cy="12" r="9"/>
+                    <circle cx="12" cy="12" r="5"/>
+                    <circle cx="12" cy="12" r="1.5" fill="currentColor"/>
+                  </svg>
+                </span>
+                <span class="text-[13.5px] font-semibold text-[#1A1A1A]">Detail Oriented</span>
+              </div>
+
+              <!-- Trait 3: Technical SEO Advocate -->
+              <div class="flex items-center gap-3">
+                <span class="w-8 h-8 rounded-lg bg-[#FDF6F2] text-[#F26522] flex items-center justify-center shrink-0">
+                  <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="11" cy="11" r="7"/>
+                    <path stroke-linecap="round" d="M16.5 16.5L21 21M8.5 11h5M11 8.5v5"/>
+                  </svg>
+                </span>
+                <span class="text-[13.5px] font-semibold text-[#1A1A1A]">Technical SEO Advocate</span>
+              </div>
+
+              <!-- Trait 4: Always Learning -->
+              <div class="flex items-center gap-3">
+                <span class="w-8 h-8 rounded-lg bg-[#FDF6F2] text-[#F26522] flex items-center justify-center shrink-0">
+                  <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M12 6.5C10.5 5 8 4.5 4 5v13c4-.5 6.5 0 8 1.5 1.5-1.5 4-2 8-1.5V5c-4-.5-6.5 0-8 1.5z"/>
+                    <line x1="12" y1="6.5" x2="12" y2="19.5"/>
+                  </svg>
+                </span>
+                <span class="text-[13.5px] font-semibold text-[#1A1A1A]">Always Learning</span>
+              </div>
+
+              <!-- Trait 5: Cross-Team Collaborator -->
+              <div class="flex items-center gap-3">
+                <span class="w-8 h-8 rounded-lg bg-[#FDF6F2] text-[#F26522] flex items-center justify-center shrink-0">
+                  <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="9" cy="8" r="3"/>
+                    <path stroke-linecap="round" d="M3 19c0-3 2.7-5 6-5s6 2 6 5"/>
+                    <circle cx="16.5" cy="9" r="2.5"/>
+                    <path stroke-linecap="round" d="M16.5 14c2.5 0 4.5 1.5 4.5 4"/>
+                  </svg>
+                </span>
+                <span class="text-[13.5px] font-semibold text-[#1A1A1A]">Cross-Team Collaborator</span>
+              </div>
+
+              <!-- Trait 6: Analytical Mindset -->
+              <div class="flex items-center gap-3">
+                <span class="w-8 h-8 rounded-lg bg-[#FDF6F2] text-[#F26522] flex items-center justify-center shrink-0">
+                  <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M9 18h6M10 22h4M12 2a7 7 0 00-4 12.75V17h8v-2.25A7 7 0 0012 2z"/>
+                  </svg>
+                </span>
+                <span class="text-[13.5px] font-semibold text-[#1A1A1A]">Analytical Mindset</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 4. SKILLS & TOOLS SECTION ==================== -->
+    <section id="skills" class="py-16 sm:py-20">
+      <div class="max-w-6xl mx-auto px-5 sm:px-8">
+        <div class="mb-10">
+          <h2 class="font-heading text-[26px] sm:text-[30px] font-bold text-[#1A1A1A] accent-stroke">
+            Skills &amp; Tools
+          </h2>
+        </div>
+
+        <!-- 9 Rounded Square Cards Grid -->
+        <div class="grid grid-cols-3 sm:grid-cols-5 lg:grid-cols-9 gap-3.5 sm:gap-4">
+          <!-- 1. Technical & On-Page SEO -->
+          <div class="group bg-[#F8F8F8] hover:bg-white border border-transparent hover:border-[#F26522]/30 rounded-2xl p-3 flex flex-col items-center justify-center text-center aspect-square transition-all duration-200 hover:-translate-y-1 hover:shadow-cardHover">
+            <div class="w-9 h-9 flex items-center justify-center text-[#1A1A1A] group-hover:text-[#F26522] transition-colors mb-1.5">
+              <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <circle cx="11" cy="11" r="6.5"/>
+                <path stroke-linecap="round" d="M16 16l4.5 4.5M8.5 11l1.8 1.8 3.2-3.6"/>
+              </svg>
+            </div>
+            <span class="text-[11px] leading-tight font-semibold text-[#1A1A1A]">Technical &amp; On-Page SEO</span>
+          </div>
+
+          <!-- 2. Google Analytics 4 -->
+          <div class="group bg-[#F8F8F8] hover:bg-white border border-transparent hover:border-[#F26522]/30 rounded-2xl p-3 flex flex-col items-center justify-center text-center aspect-square transition-all duration-200 hover:-translate-y-1 hover:shadow-cardHover">
+            <div class="w-9 h-9 flex items-center justify-center text-[#1A1A1A] group-hover:text-[#F26522] transition-colors mb-1.5">
+              <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <rect x="16" y="4" width="3.5" height="16" rx="1.75"/>
+                <rect x="10.25" y="10" width="3.5" height="10" rx="1.75"/>
+                <circle cx="6.25" cy="18.25" r="1.75"/>
+              </svg>
+            </div>
+            <span class="text-[11px] leading-tight font-semibold text-[#1A1A1A]">Google Analytics 4</span>
+          </div>
+
+          <!-- 3. Search Console -->
+          <div class="group bg-[#F8F8F8] hover:bg-white border border-transparent hover:border-[#F26522]/30 rounded-2xl p-3 flex flex-col items-center justify-center text-center aspect-square transition-all duration-200 hover:-translate-y-1 hover:shadow-cardHover">
+            <div class="w-9 h-9 flex items-center justify-center text-[#1A1A1A] group-hover:text-[#F26522] transition-colors mb-1.5">
+              <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <rect x="3" y="4" width="18" height="16" rx="2.5"/>
+                <path stroke-linecap="round" stroke-linejoin="round" d="M7 15l3.5-3.5 2.5 2.5 4-4.5"/>
+              </svg>
+            </div>
+            <span class="text-[11px] leading-tight font-semibold text-[#1A1A1A]">Search Console</span>
+          </div>
+
+          <!-- 4. SEMrush & Ahrefs -->
+          <div class="group bg-[#F8F8F8] hover:bg-white border border-transparent hover:border-[#F26522]/30 rounded-2xl p-3 flex flex-col items-center justify-center text-center aspect-square transition-all duration-200 hover:-translate-y-1 hover:shadow-cardHover">
+            <div class="w-9 h-9 flex items-center justify-center text-[#1A1A1A] group-hover:text-[#F26522] transition-colors mb-1.5">
+              <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M4 17l5-5 4 3 7-8"/>
+                <path stroke-linecap="round" stroke-linejoin="round" d="M16 7h4v4"/>
+              </svg>
+            </div>
+            <span class="text-[11px] leading-tight font-semibold text-[#1A1A1A]">SEMrush &amp; Ahrefs</span>
+          </div>
+
+          <!-- 5. SE Ranking -->
+          <div class="group bg-[#F8F8F8] hover:bg-white border border-transparent hover:border-[#F26522]/30 rounded-2xl p-3 flex flex-col items-center justify-center text-center aspect-square transition-all duration-200 hover:-translate-y-1 hover:shadow-cardHover">
+            <div class="w-9 h-9 flex items-center justify-center text-[#1A1A1A] group-hover:text-[#F26522] transition-colors mb-1.5">
+              <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M6 19V11M12 19V5M18 19V8"/>
+                <circle cx="12" cy="5" r="1.5" fill="currentColor"/>
+              </svg>
+            </div>
+            <span class="text-[11px] leading-tight font-semibold text-[#1A1A1A]">SE Ranking</span>
+          </div>
+
+          <!-- 6. WordPress CMS -->
+          <div class="group bg-[#F8F8F8] hover:bg-white border border-transparent hover:border-[#F26522]/30 rounded-2xl p-3 flex flex-col items-center justify-center text-center aspect-square transition-all duration-200 hover:-translate-y-1 hover:shadow-cardHover">
+            <div class="w-9 h-9 flex items-center justify-center text-[#1A1A1A] group-hover:text-[#F26522] transition-colors mb-1.5">
+              <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <circle cx="12" cy="12" r="9"/>
+                <path stroke-linecap="round" stroke-linejoin="round" d="M6.8 9l3.1 8.5L12 11.5l2.1 6L17.2 9"/>
+              </svg>
+            </div>
+            <span class="text-[11px] leading-tight font-semibold text-[#1A1A1A]">WordPress CMS</span>
+          </div>
+
+          <!-- 7. Google & Meta Ads -->
+          <div class="group bg-[#F8F8F8] hover:bg-white border border-transparent hover:border-[#F26522]/30 rounded-2xl p-3 flex flex-col items-center justify-center text-center aspect-square transition-all duration-200 hover:-translate-y-1 hover:shadow-cardHover">
+            <div class="w-9 h-9 flex items-center justify-center text-[#1A1A1A] group-hover:text-[#F26522] transition-colors mb-1.5">
+              <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M4 10h3l7-4v12l-7-4H4a1 1 0 01-1-1v-2a1 1 0 011-1z"/>
+                <path stroke-linecap="round" stroke-linejoin="round" d="M7 14l1.5 5h2.5l-1.5-5"/>
+                <path stroke-linecap="round" d="M18 9c1.3 1.5 1.3 4.5 0 6"/>
+              </svg>
+            </div>
+            <span class="text-[11px] leading-tight font-semibold text-[#1A1A1A]">Google &amp; Meta Ads</span>
+          </div>
+
+          <!-- 8. Content & GBP -->
+          <div class="group bg-[#F8F8F8] hover:bg-white border border-transparent hover:border-[#F26522]/30 rounded-2xl p-3 flex flex-col items-center justify-center text-center aspect-square transition-all duration-200 hover:-translate-y-1 hover:shadow-cardHover">
+            <div class="w-9 h-9 flex items-center justify-center text-[#1A1A1A] group-hover:text-[#F26522] transition-colors mb-1.5">
+              <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 21s-6-5.2-6-10a6 6 0 1112 0c0 4.8-6 10-6 10z"/>
+                <circle cx="12" cy="11" r="2"/>
+              </svg>
+            </div>
+            <span class="text-[11px] leading-tight font-semibold text-[#1A1A1A]">Content &amp; GBP</span>
+          </div>
+
+          <!-- 9. More (Interactive Toggle) -->
+          <button
+            id="more-skills-btn"
+            onclick="toggleExtraSkills()"
+            class="group bg-[#F8F8F8] hover:bg-[#FDF6F2] border border-transparent hover:border-[#F26522]/40 rounded-2xl p-3 flex flex-col items-center justify-center text-center aspect-square transition-all duration-200 hover:-translate-y-1 hover:shadow-cardHover cursor-pointer"
+          >
+            <div class="w-9 h-9 flex items-center justify-center text-[#1A1A1A] group-hover:text-[#F26522] transition-colors mb-1.5">
+              <svg class="w-6 h-6" viewBox="0 0 24 24" fill="currentColor">
+                <circle cx="6" cy="12" r="1.8"/>
+                <circle cx="12" cy="12" r="1.8"/>
+                <circle cx="18" cy="12" r="1.8"/>
+              </svg>
+            </div>
+            <span id="more-skills-label" class="text-[11px] leading-tight font-semibold text-[#1A1A1A] group-hover:text-[#F26522]">More</span>
           </button>
         </div>
-        <div class="hero-stats">
-          <div class="stat-item">
-            <strong>2 Years</strong>
-            <span>Agency &amp; EdTech SEO Experience</span>
+
+        <!-- Expandable Extra Skills Drawer -->
+        <div id="extra-skills-panel" class="hidden mt-5 bg-[#FDF6F2] border border-[#F26522]/20 rounded-2xl p-5 transition-all">
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+            <span class="text-[13px] font-bold text-[#1A1A1A]">Additional SEO, Content &amp; AI Marketing Stack</span>
+            <button onclick="toggleExtraSkills()" class="text-[12px] font-medium text-[#F26522] hover:underline cursor-pointer">Hide</button>
           </div>
-          <div class="stat-item">
-            <strong>360° SEO</strong>
-            <span>On-Page, Off-Page, Technical &amp; Local</span>
-          </div>
-          <div class="stat-item">
-            <strong>15+ Tools</strong>
-            <span>GA4, GSC, SEMrush, Ahrefs &amp; AI Suite</span>
+          <div class="flex flex-wrap gap-2">
+            <span class="px-3.5 py-1.5 bg-white rounded-xl text-[12.5px] font-medium text-[#1A1A1A] border border-gray-200/80">Screaming Frog</span>
+            <span class="px-3.5 py-1.5 bg-white rounded-xl text-[12.5px] font-medium text-[#1A1A1A] border border-gray-200/80">Moz</span>
+            <span class="px-3.5 py-1.5 bg-white rounded-xl text-[12.5px] font-medium text-[#1A1A1A] border border-gray-200/80">Local SEO &amp; Citations</span>
+            <span class="px-3.5 py-1.5 bg-white rounded-xl text-[12.5px] font-medium text-[#1A1A1A] border border-gray-200/80">LinkedIn Newsletters</span>
+            <span class="px-3.5 py-1.5 bg-white rounded-xl text-[12.5px] font-medium text-[#1A1A1A] border border-gray-200/80">Press Releases</span>
+            <span class="px-3.5 py-1.5 bg-white rounded-xl text-[12.5px] font-medium text-[#1A1A1A] border border-gray-200/80">Canva</span>
+            <span class="px-3.5 py-1.5 bg-white rounded-xl text-[12.5px] font-medium text-[#1A1A1A] border border-gray-200/80">ChatGPT</span>
+            <span class="px-3.5 py-1.5 bg-white rounded-xl text-[12.5px] font-medium text-[#1A1A1A] border border-gray-200/80">Claude</span>
+            <span class="px-3.5 py-1.5 bg-white rounded-xl text-[12.5px] font-medium text-[#1A1A1A] border border-gray-200/80">Gemini</span>
+            <span class="px-3.5 py-1.5 bg-white rounded-xl text-[12.5px] font-medium text-[#1A1A1A] border border-gray-200/80">Meta Business Suite</span>
           </div>
         </div>
       </div>
+    </section>
 
-      <!-- Profile Summary Card -->
-      <aside class="profile-card">
-        <div class="avatar-ring">
-          <div class="avatar-inner">SB</div>
-        </div>
-        <h3>SASIKUMAR B</h3>
-        <p class="profile-role">Digital Marketing Executive</p>
-        <ul class="profile-meta">
-          <li>
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
-              <polyline points="22,6 12,13 2,6"></polyline>
-            </svg>
-            <a href="mailto:sasibalu.b@gmail.com">sasibalu.b@gmail.com</a>
-          </li>
-          <li>
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
-            </svg>
-            <a href="tel:+918610407076">+91 86104 07076</a>
-          </li>
-          <li>
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
-              <rect x="2" y="9" width="4" height="12"></rect>
-              <circle cx="4" cy="4" r="2"></circle>
-            </svg>
-            <a href="https://linkedin.com/in/b-sasi-kumar" target="_blank" rel="noopener noreferrer">linkedin.com/in/b-sasi-kumar</a>
-          </li>
-          <li>
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
-              <circle cx="12" cy="10" r="3"></circle>
-            </svg>
-            <span>Tamil Nadu, India</span>
-          </li>
-        </ul>
-        <div class="lang-badges">
-          <span class="lang-badge">Tamil — Native</span>
-          <span class="lang-badge">English — Professional</span>
-        </div>
-      </aside>
-    </div>
-  </section>
+    <!-- ==================== 5. SELECTED WORK SECTION ==================== -->
+    <section id="work" class="py-16 sm:py-24">
+      <div class="max-w-6xl mx-auto px-5 sm:px-8">
+        <!-- Header Row -->
+        <div class="flex flex-wrap items-end justify-between gap-4 mb-10">
+          <h2 class="font-heading text-[26px] sm:text-[30px] font-bold text-[#1A1A1A] accent-stroke">
+            Selected Work
+          </h2>
 
-  <!-- Key Achievements -->
-  <section id="achievements">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-tag">Core Impact</span>
-        <h2>Key Achievements &amp; Highlights</h2>
-        <p>Proven track record executing organic search, local visibility, and high-converting content strategies across agency and EdTech projects.</p>
-      </div>
-
-      <div class="achievements-grid">
-        <div class="achievement-card">
-          <div class="icon-box">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <circle cx="11" cy="11" r="8"></circle>
-              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          <button
+            onclick="openAllProjectsModal()"
+            class="group inline-flex items-center gap-1.5 text-[13.5px] font-semibold text-[#1A1A1A] hover:text-[#F26522] border-b-2 border-[#F26522] pb-0.5 transition-colors cursor-pointer"
+          >
+            <span>View All Projects</span>
+            <svg class="w-4 h-4 text-[#F26522] group-hover:translate-x-0.5 transition-transform" viewBox="0 0 16 16" fill="none">
+              <path d="M3.333 8h9.334M8.667 4l4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
             </svg>
-          </div>
-          <h3>End-to-End SEO Execution</h3>
-          <p>Managed comprehensive SEO lifecycles spanning On-Page, Off-Page, Technical, and Local SEO to strengthen search engine authority.</p>
+          </button>
         </div>
 
-        <div class="achievement-card">
-          <div class="icon-box">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <polyline points="23 6 13.5 15.5 8.5 10.5 1 18"></polyline>
-              <polyline points="17 6 23 6 23 12"></polyline>
-            </svg>
-          </div>
-          <h3>Organic Visibility Growth</h3>
-          <p>Improved website rankings, impressions, and click-through rates through targeted keyword research and on-page content enhancements.</p>
-        </div>
-
-        <div class="achievement-card">
-          <div class="icon-box">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
-              <circle cx="12" cy="10" r="3"></circle>
-            </svg>
-          </div>
-          <h3>Local SEO &amp; GBP Mastery</h3>
-          <p>Optimized Google Business Profiles and built local citation ecosystems to capture high-intent regional search traffic.</p>
-        </div>
-
-        <div class="achievement-card">
-          <div class="icon-box">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
-              <polyline points="14 2 14 8 20 8"></polyline>
-              <line x1="16" y1="13" x2="8" y2="13"></line>
-              <line x1="16" y1="17" x2="8" y2="17"></line>
-            </svg>
-          </div>
-          <h3>Multi-Format Content Assets</h3>
-          <p>Produced SEO-optimized blogs, landing pages, press releases, and LinkedIn newsletters tailored to user search intent.</p>
-        </div>
-
-        <div class="achievement-card">
-          <div class="icon-box">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <line x1="18" y1="20" x2="18" y2="10"></line>
-              <line x1="12" y1="20" x2="12" y2="4"></line>
-              <line x1="6" y1="20" x2="6" y2="14"></line>
-            </svg>
-          </div>
-          <h3>Data-Driven Performance Tracking</h3>
-          <p>Monitored keyword movements, organic traffic, and user engagement via GA4, Google Search Console, and SE Ranking.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Experience -->
-  <section id="experience" class="alt-bg">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-tag">Career Journey</span>
-        <h2>Professional Experience</h2>
-        <p>Progressive digital marketing experience delivering full-funnel SEO and content growth at Eflot Digital Marketing Agency.</p>
-      </div>
-
-      <div class="timeline">
-        <!-- Role 1 -->
-        <article class="exp-card">
-          <div class="exp-top">
-            <div>
-              <h3 class="exp-title">Digital Marketing Executive</h3>
-              <p class="exp-company">Eflot — Digital Marketing Agency</p>
+        <!-- 3-Column Project Cards Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-7">
+          <!-- Card 1: Eflot Agency Growth & SEO -->
+          <article
+            onclick="openProjectModal('eflot')"
+            class="group bg-white rounded-2xl border border-gray-100 overflow-hidden shadow-soft hover:shadow-cardHover hover:-translate-y-1 transition-all duration-300 cursor-pointer flex flex-col"
+          >
+            <!-- Warm Cream Preview Area (#FAF0EA) -->
+            <div class="bg-[#FAF0EA] h-52 flex items-center justify-center p-5 overflow-hidden relative">
+              <svg viewBox="0 0 280 185" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full max-w-[235px] h-auto group-hover:scale-105 transition-transform duration-300">
+                <!-- Monitor Stand -->
+                <path d="M122 146H158L164 166H116L122 146Z" fill="#1A1A1A"/>
+                <rect x="98" y="165" width="84" height="5" rx="2.5" fill="#1A1A1A"/>
+                <!-- Monitor Outer Frame -->
+                <rect x="34" y="18" width="212" height="130" rx="10" fill="#1A1A1A"/>
+                <!-- Screen Inner -->
+                <rect x="42" y="25" width="196" height="113" rx="5" fill="#FFFFFF"/>
+                <!-- Left SEO Audit & Keyword Ranking Panel -->
+                <rect x="48" y="32" width="106" height="99" rx="4" fill="#FAFAFA" stroke="#EBEBEB"/>
+                <rect x="55" y="39" width="52" height="5.5" rx="2.75" fill="#1A1A1A"/>
+                <rect x="55" y="49" width="76" height="3.5" rx="1.75" fill="#D4D4D4"/>
+                <!-- SEO Metric Row 1 -->
+                <rect x="55" y="60" width="92" height="18" rx="3" fill="#FFFFFF" stroke="#ECECEC"/>
+                <circle cx="64" cy="69" r="4.5" fill="#F26522"/>
+                <rect x="73" y="66.5" width="44" height="4.5" rx="2" fill="#1A1A1A"/>
+                <rect x="126" y="66" width="15" height="6" rx="2" fill="#FAF0EA"/>
+                <!-- SEO Metric Row 2 -->
+                <rect x="55" y="83" width="92" height="18" rx="3" fill="#FFFFFF" stroke="#ECECEC"/>
+                <circle cx="64" cy="92" r="4.5" fill="#F4A261"/>
+                <rect x="73" y="89.5" width="50" height="4.5" rx="2" fill="#5A5A5A"/>
+                <!-- SEO Metric Row 3 -->
+                <rect x="55" y="106" width="92" height="18" rx="3" fill="#FFFFFF" stroke="#ECECEC"/>
+                <circle cx="64" cy="115" r="4.5" fill="#F26522"/>
+                <rect x="73" y="112.5" width="40" height="4.5" rx="2" fill="#5A5A5A"/>
+                <!-- Right Dark GBP & Newsletter Panel -->
+                <rect x="160" y="32" width="72" height="99" rx="5" fill="#1A1A1A"/>
+                <circle cx="196" cy="53" r="11" fill="#2E2E2E" stroke="#F26522" stroke-width="2"/>
+                <path d="M192 53l2.5 2.5 5-5" stroke="#F26522" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                <rect x="174" y="72" width="44" height="5" rx="2.5" fill="#FFFFFF"/>
+                <rect x="180" y="82" width="32" height="3.5" rx="1.75" fill="#8A8A8A"/>
+                <rect x="172" y="96" width="48" height="10" rx="3" fill="#F26522"/>
+                <rect x="172" y="112" width="48" height="10" rx="3" fill="#2E2E2E"/>
+              </svg>
             </div>
-            <div class="exp-meta-right">
-              <span class="date-pill">May 2025 – July 2026</span>
-              <span class="project-pill">Project: Eflot</span>
+
+            <!-- Content Area -->
+            <div class="p-6 flex-1 flex flex-col justify-between space-y-4">
+              <div class="space-y-2.5">
+                <div class="flex items-center gap-2">
+                  <h3 class="font-heading text-[18px] font-bold text-[#1A1A1A] group-hover:text-[#F26522] transition-colors">
+                    Eflot Agency Growth &amp; SEO
+                  </h3>
+                  <svg class="w-4 h-4 text-[#F26522] shrink-0" viewBox="0 0 16 16" fill="none">
+                    <path d="M6.667 3.333H3.333v9.334h9.334V9.333M10 2.667h3.333V6M6.667 9.333L13.333 2.667" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </div>
+                <p class="text-[13.5px] leading-[1.65] text-[#5A5A5A]">
+                  End-to-end SEO strategy, technical site audits, press releases, and Google Business Profile optimization driving organic rankings.
+                </p>
+              </div>
+
+              <div class="pt-1 flex flex-wrap items-center gap-2 text-[12px] font-medium text-[#7A7A7A]">
+                <span>On-Page &amp; Technical SEO</span>
+                <span class="text-[#F26522]">•</span>
+                <span>Local GBP</span>
+                <span class="text-[#F26522]">•</span>
+                <span>LinkedIn Newsletters</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 2: Skillfloor EdTech Organic Scale -->
+          <article
+            onclick="openProjectModal('skillfloor')"
+            class="group bg-white rounded-2xl border border-gray-100 overflow-hidden shadow-soft hover:shadow-cardHover hover:-translate-y-1 transition-all duration-300 cursor-pointer flex flex-col"
+          >
+            <!-- Soft Gray Preview Area (#F3F3F3) -->
+            <div class="bg-[#F3F3F3] h-52 flex items-center justify-center p-5 overflow-hidden relative">
+              <svg viewBox="0 0 280 185" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full max-w-[235px] h-auto group-hover:scale-105 transition-transform duration-300">
+                <!-- Laptop Screen Frame -->
+                <rect x="44" y="22" width="192" height="122" rx="9" fill="#1A1A1A"/>
+                <rect x="51" y="29" width="178" height="108" rx="4" fill="#FFFFFF"/>
+                <!-- Laptop Base -->
+                <path d="M26 144H254L246 153H34L26 144Z" fill="#D1D5DB" stroke="#1A1A1A" stroke-width="1.6" stroke-linejoin="round"/>
+                <rect x="120" y="144" width="40" height="3" rx="1.5" fill="#9CA3AF"/>
+
+                <!-- Top Bar inside Search Console / Organic Analytics -->
+                <rect x="57" y="34" width="166" height="12" rx="2" fill="#FAF0EA"/>
+                <circle cx="64" cy="40" r="2.5" fill="#F26522"/>
+                <rect x="71" y="38.5" width="46" height="3" rx="1.5" fill="#1A1A1A"/>
+
+                <!-- Left Course Landing Page Preview Card -->
+                <rect x="57" y="51" width="58" height="78" rx="4" fill="#FAFAFA" stroke="#E5E7EB"/>
+                <rect x="66" y="60" width="40" height="22" rx="3" fill="#FAF0EA" stroke="#1A1A1A" stroke-width="1.2"/>
+                <path d="M74 74l6-6 5 4 7-7" stroke="#F26522" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                <rect x="66" y="88" width="40" height="4" rx="2" fill="#1A1A1A"/>
+                <rect x="71" y="96" width="30" height="3" rx="1.5" fill="#9CA3AF"/>
+                <rect x="65" y="106" width="42" height="14" rx="3" fill="#F26522"/>
+
+                <!-- Right Impressions & CTR Growth Charts -->
+                <rect x="121" y="51" width="102" height="36" rx="4" fill="#FAFAFA" stroke="#E5E7EB"/>
+                <!-- Line Chart -->
+                <path d="M129 77L144 68L158 73L174 60L190 65L212 56" stroke="#F26522" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+                <circle cx="174" cy="60" r="2.5" fill="#1A1A1A"/>
+                <circle cx="212" cy="56" r="2.5" fill="#F26522"/>
+
+                <!-- Bottom Keyword Ranking Bar Chart -->
+                <rect x="121" y="92" width="102" height="37" rx="4" fill="#FAFAFA" stroke="#E5E7EB"/>
+                <rect x="131" y="110" width="9" height="14" rx="1.5" fill="#D1D5DB"/>
+                <rect x="145" y="104" width="9" height="20" rx="1.5" fill="#F26522"/>
+                <rect x="159" y="108" width="9" height="16" rx="1.5" fill="#D1D5DB"/>
+                <rect x="173" y="99" width="9" height="25" rx="1.5" fill="#1A1A1A"/>
+                <rect x="187" y="103" width="9" height="21" rx="1.5" fill="#F26522"/>
+                <rect x="201" y="97" width="9" height="27" rx="1.5" fill="#F26522"/>
+              </svg>
+            </div>
+
+            <!-- Content Area -->
+            <div class="p-6 flex-1 flex flex-col justify-between space-y-4">
+              <div class="space-y-2.5">
+                <div class="flex items-center gap-2">
+                  <h3 class="font-heading text-[18px] font-bold text-[#1A1A1A] group-hover:text-[#F26522] transition-colors">
+                    Skillfloor EdTech Organic Scale
+                  </h3>
+                  <svg class="w-4 h-4 text-[#F26522] shrink-0" viewBox="0 0 16 16" fill="none">
+                    <path d="M6.667 3.333H3.333v9.334h9.334V9.333M10 2.667h3.333V6M6.667 9.333L13.333 2.667" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </div>
+                <p class="text-[13.5px] leading-[1.65] text-[#5A5A5A]">
+                  Full-funnel On-Page and Off-Page optimization for EdTech course pages, boosting search impressions, CTR, and organic enrollments.
+                </p>
+              </div>
+
+              <div class="pt-1 flex flex-wrap items-center gap-2 text-[12px] font-medium text-[#7A7A7A]">
+                <span>Keyword Research</span>
+                <span class="text-[#F26522]">•</span>
+                <span>Course Page SEO</span>
+                <span class="text-[#F26522]">•</span>
+                <span>Link Building</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 3: Local SEO & GBP Dominance -->
+          <article
+            onclick="openProjectModal('localseo')"
+            class="group bg-white rounded-2xl border border-gray-100 overflow-hidden shadow-soft hover:shadow-cardHover hover:-translate-y-1 transition-all duration-300 cursor-pointer flex flex-col"
+          >
+            <!-- Warm Cream Preview Area (#FAF0EA) -->
+            <div class="bg-[#FAF0EA] h-52 flex items-center justify-center p-5 overflow-hidden relative">
+              <svg viewBox="0 0 280 185" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full max-w-[235px] h-auto group-hover:scale-105 transition-transform duration-300">
+                <!-- Tilted Smartphone showing Local Map Pack & GBP Listing -->
+                <g transform="rotate(11 140 92)">
+                  <rect x="98" y="14" width="84" height="156" rx="15" fill="#1A1A1A"/>
+                  <rect x="103" y="19" width="74" height="146" rx="11" fill="#FFFFFF"/>
+                  <!-- Dynamic Notch -->
+                  <rect x="128" y="24" width="24" height="4.5" rx="2.25" fill="#1A1A1A"/>
+
+                  <!-- Local Search Header -->
+                  <rect x="111" y="35" width="58" height="10" rx="5" fill="#F8F8F8" stroke="#E5E7EB"/>
+                  <circle cx="117" cy="40" r="2.2" stroke="#F26522" stroke-width="1.3"/>
+                  <rect x="123" y="38.5" width="32" height="3" rx="1.5" fill="#1A1A1A"/>
+
+                  <!-- Map Pin Card -->
+                  <rect x="110" y="50" width="60" height="34" rx="5" fill="#FDF6F2" stroke="#F3DFD3"/>
+                  <path d="M140 74s-7-6.2-7-11.5a7 7 0 1114 0c0 5.3-7 11.5-7 11.5z" fill="#F26522"/>
+                  <circle cx="140" cy="62.5" r="2.3" fill="#FFFFFF"/>
+
+                  <!-- GBP Local Pack Result 1 -->
+                  <rect x="110" y="89" width="60" height="24" rx="4" fill="#FAFAFA" stroke="#ECECEC"/>
+                  <circle cx="119" cy="101" r="5" fill="#F26522"/>
+                  <rect x="128" y="96.5" width="34" height="3.8" rx="1.9" fill="#1A1A1A"/>
+                  <rect x="128" y="103" width="24" height="3" rx="1.5" fill="#F26522"/>
+
+                  <!-- GBP Local Pack Result 2 -->
+                  <rect x="110" y="117" width="60" height="24" rx="4" fill="#FAFAFA" stroke="#ECECEC"/>
+                  <circle cx="119" cy="129" r="5" fill="#1A1A1A"/>
+                  <rect x="128" y="124.5" width="30" height="3.8" rx="1.9" fill="#1A1A1A"/>
+                  <rect x="128" y="131" width="20" height="3" rx="1.5" fill="#9CA3AF"/>
+
+                  <!-- Bottom CTA Pill -->
+                  <rect x="116" y="148" width="48" height="9" rx="4.5" fill="#F26522"/>
+                </g>
+              </svg>
+            </div>
+
+            <!-- Content Area -->
+            <div class="p-6 flex-1 flex flex-col justify-between space-y-4">
+              <div class="space-y-2.5">
+                <div class="flex items-center gap-2">
+                  <h3 class="font-heading text-[18px] font-bold text-[#1A1A1A] group-hover:text-[#F26522] transition-colors">
+                    Local SEO &amp; GBP Dominance
+                  </h3>
+                  <svg class="w-4 h-4 text-[#F26522] shrink-0" viewBox="0 0 16 16" fill="none">
+                    <path d="M6.667 3.333H3.333v9.334h9.334V9.333M10 2.667h3.333V6M6.667 9.333L13.333 2.667" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </div>
+                <p class="text-[13.5px] leading-[1.65] text-[#5A5A5A]">
+                  Hyper-local search optimization, citation building, and conversion-focused landing pages tracked via GA4 and SE Ranking.
+                </p>
+              </div>
+
+              <div class="pt-1 flex flex-wrap items-center gap-2 text-[12px] font-medium text-[#7A7A7A]">
+                <span>Local Citations</span>
+                <span class="text-[#F26522]">•</span>
+                <span>GMB Optimization</span>
+                <span class="text-[#F26522]">•</span>
+                <span>GA4 &amp; GSC</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 6. EXPERIENCE & EDUCATION SECTION ==================== -->
+    <section id="experience" class="py-16 sm:py-20">
+      <div class="max-w-6xl mx-auto px-5 sm:px-8">
+        <div class="mb-12">
+          <h2 class="font-heading text-[26px] sm:text-[30px] font-bold text-[#1A1A1A] accent-stroke">
+            Experience
+          </h2>
+        </div>
+
+        <!-- 3-Column Horizontal Timeline -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-10 md:gap-8">
+          <!-- Item 1: Digital Marketing Executive -->
+          <div class="flex items-start gap-4">
+            <div class="w-12 h-12 rounded-2xl bg-[#F8F8F8] flex items-center justify-center text-[#1A1A1A] shrink-0 mt-1">
+              <!-- Briefcase Icon -->
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M10 4h4a2 2 0 012 2v1h3a2 2 0 012 2v9a2 2 0 01-2 2H5a2 2 0 01-2-2V9a2 2 0 012-2h3V6a2 2 0 012-2zm4 3V6h-4v1h4z"/>
+              </svg>
+            </div>
+            <div class="flex-1 space-y-1.5">
+              <p class="text-[12px] font-semibold text-[#F26522]">May 2025 – July 2026</p>
+              <h3 class="font-heading text-[16.5px] font-bold text-[#1A1A1A]">Digital Marketing Executive</h3>
+              <p class="text-[12.5px] font-semibold text-[#F26522]">Eflot - Digital Marketing Agency</p>
+
+              <!-- Horizontal Dashed Line with Orange Dot -->
+              <div class="flex items-center py-2">
+                <div class="h-[1px] flex-1 border-t border-dashed border-gray-300"></div>
+                <span class="w-2 h-2 rounded-full bg-[#F26522] ml-1"></span>
+              </div>
+
+              <p class="text-[13px] leading-[1.65] text-[#5A5A5A]">
+                Led end-to-end On-Page, Off-Page, Technical, and Local SEO, GBP management, backlinks, and GA4/GSC reporting.
+              </p>
             </div>
           </div>
-          <ul class="exp-list">
-            <li>Planned and executed end-to-end SEO strategies—covering On-Page, Off-Page, Technical, and Local SEO—to elevate organic rankings and brand visibility.</li>
-            <li>Conducted comprehensive keyword research, technical SEO audits, website optimization, content enhancements, and competitor gap analysis.</li>
-            <li>Managed high-authority backlink acquisition, Google Business Profile optimization, local citations, press releases, and LinkedIn newsletters.</li>
-            <li>Tracked keyword rankings, impressions, clicks, CTR, and organic traffic growth using Google Analytics 4 (GA4), Google Search Console, and SE Ranking.</li>
-            <li>Collaborated cross-functionally with content writers and web developers to implement technical SEO best practices and enhance user experience.</li>
-          </ul>
-        </article>
 
-        <!-- Role 2 -->
-        <article class="exp-card">
-          <div class="exp-top">
-            <div>
-              <h3 class="exp-title">Digital Marketing Intern</h3>
-              <p class="exp-company">Eflot — Digital Marketing Agency</p>
+          <!-- Item 2: Digital Marketing Intern -->
+          <div class="flex items-start gap-4">
+            <div class="w-12 h-12 rounded-2xl bg-[#F8F8F8] flex items-center justify-center text-[#1A1A1A] shrink-0 mt-1">
+              <!-- Growth Analytics Window Icon -->
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9">
+                <rect x="3" y="4" width="18" height="16" rx="3"/>
+                <path stroke-linecap="round" stroke-linejoin="round" d="M7.5 14.5l3-3 2.5 2 3.5-4"/>
+              </svg>
             </div>
-            <div class="exp-meta-right">
-              <span class="date-pill">August 2024 – April 2025</span>
-              <span class="project-pill">Project: Skillfloor (EdTech Platform)</span>
+            <div class="flex-1 space-y-1.5">
+              <p class="text-[12px] font-semibold text-[#F26522]">Aug 2024 – Apr 2025</p>
+              <h3 class="font-heading text-[16.5px] font-bold text-[#1A1A1A]">Digital Marketing Intern</h3>
+              <p class="text-[12.5px] font-semibold text-[#F26522]">Eflot (Project: Skillfloor)</p>
+
+              <!-- Horizontal Dashed Line with Orange Dot -->
+              <div class="flex items-center py-2">
+                <div class="h-[1px] flex-1 border-t border-dashed border-gray-300"></div>
+                <span class="w-2 h-2 rounded-full bg-[#F26522] ml-1"></span>
+              </div>
+
+              <p class="text-[13px] leading-[1.65] text-[#5A5A5A]">
+                Executed keyword research, course &amp; landing page optimization, link building, and GSC/GA4 performance tracking.
+              </p>
             </div>
           </div>
-          <ul class="exp-list">
-            <li>Applied core SEO methodologies across live EdTech campaigns, executing keyword research, On-Page SEO, and Off-Page link-building workflows.</li>
-            <li>Optimized course pages and conversion landing pages using strategic title tags, meta descriptions, internal linking architecture, image alt/compression optimization, and content refinement.</li>
-            <li>Built domain authority through targeted directory submissions, social bookmarking, profile creation, and guest/blog submissions.</li>
-            <li>Performed competitor benchmarking and keyword opportunity analysis to strengthen organic search positioning for Skillfloor programs.</li>
-            <li>Monitored site health and organic traffic metrics using Google Search Console and Google Analytics to support ongoing growth initiatives.</li>
-          </ul>
-        </article>
-      </div>
-    </div>
-  </section>
 
-  <!-- Skills -->
-  <section id="skills">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-tag">Capabilities</span>
-        <h2>Professional Skills</h2>
-        <p>Filter by marketing discipline to explore core competencies across organic search, paid media, content, and analytics.</p>
-      </div>
+          <!-- Item 3: MBA – Marketing & Analytics -->
+          <div class="flex items-start gap-4">
+            <div class="w-12 h-12 rounded-2xl bg-[#F8F8F8] flex items-center justify-center text-[#1A1A1A] shrink-0 mt-1">
+              <!-- Graduation Cap Icon -->
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 4L2 9l10 5 10-5-10-5z"/>
+                <path stroke-linecap="round" stroke-linejoin="round" d="M6 11.5v5c0 1.8 2.7 3.5 6 3.5s6-1.7 6-3.5v-5"/>
+              </svg>
+            </div>
+            <div class="flex-1 space-y-1.5">
+              <p class="text-[12px] font-semibold text-[#F26522]">2022 – 2024</p>
+              <h3 class="font-heading text-[16.5px] font-bold text-[#1A1A1A]">MBA – Marketing &amp; Analytics</h3>
+              <p class="text-[12.5px] font-semibold text-[#F26522]">Sri Ramakrishna Engg. College</p>
 
-      <div class="filter-tabs" role="tablist">
-        <button class="filter-btn active" data-filter="all">All Skills</button>
-        <button class="filter-btn" data-filter="seo">SEO &amp; Local</button>
-        <button class="filter-btn" data-filter="content">Content Marketing</button>
-        <button class="filter-btn" data-filter="paid-social">Paid &amp; Social</button>
-        <button class="filter-btn" data-filter="analytics-web">Analytics &amp; Web</button>
-      </div>
+              <!-- Horizontal Dashed Line with Orange Dot -->
+              <div class="flex items-center py-2">
+                <div class="h-[1px] flex-1 border-t border-dashed border-gray-300"></div>
+                <span class="w-2 h-2 rounded-full bg-[#F26522] ml-1"></span>
+              </div>
 
-      <div class="skills-grid">
-        <div class="skill-group" data-category="seo">
-          <h3>Search Engine Optimization (SEO)</h3>
-          <div class="skill-tags">
-            <span class="skill-tag">Search Engine Optimization</span>
-            <span class="skill-tag">On-Page SEO</span>
-            <span class="skill-tag">Off-Page SEO</span>
-            <span class="skill-tag">Technical SEO</span>
-            <span class="skill-tag">Local SEO</span>
-            <span class="skill-tag">Keyword Research</span>
-            <span class="skill-tag">Competitor Analysis</span>
-            <span class="skill-tag">Website Audits</span>
-            <span class="skill-tag">Link Building</span>
-            <span class="skill-tag">Google Business Profile Optimization</span>
-          </div>
-        </div>
-
-        <div class="skill-group" data-category="content">
-          <h3>Content Marketing</h3>
-          <div class="skill-tags">
-            <span class="skill-tag">SEO Content Writing</span>
-            <span class="skill-tag">Blog Writing</span>
-            <span class="skill-tag">Landing Page Optimization</span>
-            <span class="skill-tag">Press Release Writing</span>
-            <span class="skill-tag">LinkedIn Newsletters</span>
-          </div>
-        </div>
-
-        <div class="skill-group" data-category="paid-social">
-          <h3>Social Media &amp; Performance Marketing</h3>
-          <div class="skill-tags">
-            <span class="skill-tag">Google Ads</span>
-            <span class="skill-tag">Meta Ads</span>
-            <span class="skill-tag">Meta Business Suite</span>
-            <span class="skill-tag">Content Calendar Planning</span>
-            <span class="skill-tag">Content Curation</span>
-            <span class="skill-tag">Social Media Posting</span>
-            <span class="skill-tag">Social Media Campaign Management</span>
-          </div>
-        </div>
-
-        <div class="skill-group" data-category="analytics-web">
-          <h3>Analytics, Reporting &amp; Web CMS</h3>
-          <div class="skill-tags">
-            <span class="skill-tag">Google Analytics 4 (GA4)</span>
-            <span class="skill-tag">Google Search Console</span>
-            <span class="skill-tag">SEO Performance Reporting</span>
-            <span class="skill-tag">Keyword Tracking</span>
-            <span class="skill-tag">Traffic Analysis</span>
-            <span class="skill-tag">WordPress</span>
-            <span class="skill-tag">Basic Website Management</span>
+              <p class="text-[13px] leading-[1.65] text-[#5A5A5A]">
+                Master of Business Administration specializing in Marketing &amp; Business Analytics (following B.Com Computer Applications, 2019–2022).
+              </p>
+            </div>
           </div>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- Tools -->
-  <section id="tools" class="alt-bg">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-tag">Tech Stack</span>
-        <h2>Marketing, SEO &amp; AI Tools</h2>
-        <p>Industry-standard auditing platforms, analytics suites, CMS tools, and AI workflows used daily.</p>
-      </div>
+    <!-- ==================== 7. MY PROCESS SECTION ==================== -->
+    <section id="process" class="py-16 sm:py-24">
+      <div class="max-w-6xl mx-auto px-5 sm:px-8">
+        <div class="mb-14">
+          <h2 class="font-heading text-[26px] sm:text-[30px] font-bold text-[#1A1A1A] accent-stroke">
+            My Process
+          </h2>
+        </div>
 
-      <div class="tools-grid">
-        <div class="tool-card">
-          <h4>SEO &amp; Analytics</h4>
-          <div class="tool-list">
-            <span class="tool-pill">SE Ranking</span>
-            <span class="tool-pill">SEMrush</span>
-            <span class="tool-pill">Ahrefs</span>
-            <span class="tool-pill">Moz</span>
-            <span class="tool-pill">Screaming Frog</span>
-            <span class="tool-pill">Google Analytics 4</span>
-            <span class="tool-pill">Google Search Console</span>
+        <!-- 5-Step Horizontal Process Flow -->
+        <div class="relative grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-8 lg:gap-4">
+          <!-- Connector Horizontal Line (Desktop) -->
+          <div class="hidden lg:block absolute top-8 left-[10%] right-[10%] border-t-2 border-dashed border-[#F26522]/35 z-0"></div>
+
+          <!-- Step 01: Audit & Research -->
+          <div class="relative z-10 flex flex-col items-center text-center px-2">
+            <div class="w-16 h-16 rounded-full bg-[#F8F8F8] border border-gray-200/80 flex items-center justify-center text-[#1A1A1A] mb-4 shadow-2xs">
+              <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <circle cx="11" cy="11" r="6.5"/>
+                <path stroke-linecap="round" d="M16 16l4.5 4.5"/>
+              </svg>
+            </div>
+            <span class="text-[12px] font-bold text-[#F26522] mb-1">01</span>
+            <h3 class="font-heading text-[15px] font-bold text-[#1A1A1A] mb-1.5">Audit &amp; Research</h3>
+            <p class="text-[12.5px] leading-[1.55] text-[#666666] max-w-[175px]">
+              Deep-dive keyword, competitor, and technical site audits.
+            </p>
+          </div>
+
+          <!-- Step 02: Strategize -->
+          <div class="relative z-10 flex flex-col items-center text-center px-2">
+            <div class="w-16 h-16 rounded-full bg-[#F8F8F8] border border-gray-200/80 flex items-center justify-center text-[#1A1A1A] mb-4 shadow-2xs">
+              <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M16.5 3.5a2.1 2.1 0 013 3L7 19l-4 1 1-4L16.5 3.5z"/>
+              </svg>
+            </div>
+            <span class="text-[12px] font-bold text-[#F26522] mb-1">02</span>
+            <h3 class="font-heading text-[15px] font-bold text-[#1A1A1A] mb-1.5">Strategize</h3>
+            <p class="text-[12.5px] leading-[1.55] text-[#666666] max-w-[175px]">
+              Plan content, on-page structure, and local SEO roadmaps.
+            </p>
+          </div>
+
+          <!-- Step 03: Optimize & Execute -->
+          <div class="relative z-10 flex flex-col items-center text-center px-2">
+            <div class="w-16 h-16 rounded-full bg-[#F8F8F8] border border-gray-200/80 flex items-center justify-center text-[#1A1A1A] mb-4 shadow-2xs">
+              <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 00-2.91-.09z"/>
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 15l-3-3a22 22 0 012-3.95A12.88 12.88 0 0122 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 01-4 2z"/>
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"/>
+              </svg>
+            </div>
+            <span class="text-[12px] font-bold text-[#F26522] mb-1">03</span>
+            <h3 class="font-heading text-[15px] font-bold text-[#1A1A1A] mb-1.5">Optimize &amp; Execute</h3>
+            <p class="text-[12.5px] leading-[1.55] text-[#666666] max-w-[175px]">
+              Implement technical fixes, SEO copy, GBP, and quality backlinks.
+            </p>
+          </div>
+
+          <!-- Step 04: Track & Measure -->
+          <div class="relative z-10 flex flex-col items-center text-center px-2">
+            <div class="w-16 h-16 rounded-full bg-[#F8F8F8] border border-gray-200/80 flex items-center justify-center text-[#1A1A1A] mb-4 shadow-2xs">
+              <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <rect x="3" y="4" width="18" height="16" rx="2.5"/>
+                <path stroke-linecap="round" stroke-linejoin="round" d="M7 14l3-3 2.5 2.5 4.5-5"/>
+              </svg>
+            </div>
+            <span class="text-[12px] font-bold text-[#F26522] mb-1">04</span>
+            <h3 class="font-heading text-[15px] font-bold text-[#1A1A1A] mb-1.5">Track &amp; Measure</h3>
+            <p class="text-[12.5px] leading-[1.55] text-[#666666] max-w-[175px]">
+              Monitor rankings, CTR, and traffic in GA4 &amp; GSC.
+            </p>
+          </div>
+
+          <!-- Step 05: Iterate & Scale -->
+          <div class="relative z-10 flex flex-col items-center text-center px-2">
+            <div class="w-16 h-16 rounded-full bg-[#F8F8F8] border border-gray-200/80 flex items-center justify-center text-[#1A1A1A] mb-4 shadow-2xs">
+              <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M4 20h16M6 16v-3M10 16v-5M14 16v-7M18 16V7"/>
+                <path stroke-linecap="round" stroke-linejoin="round" d="M6 10l4-2 4-2 4-2"/>
+              </svg>
+            </div>
+            <span class="text-[12px] font-bold text-[#F26522] mb-1">05</span>
+            <h3 class="font-heading text-[15px] font-bold text-[#1A1A1A] mb-1.5">Iterate &amp; Scale</h3>
+            <p class="text-[12.5px] leading-[1.55] text-[#666666] max-w-[175px]">
+              Refine campaigns and scale top-performing growth channels.
+            </p>
           </div>
         </div>
-
-        <div class="tool-card">
-          <h4>AI Productivity Suite</h4>
-          <div class="tool-list">
-            <span class="tool-pill">ChatGPT</span>
-            <span class="tool-pill">Claude</span>
-            <span class="tool-pill">Gemini</span>
-          </div>
-        </div>
-
-        <div class="tool-card">
-          <h4>CMS &amp; Web</h4>
-          <div class="tool-list">
-            <span class="tool-pill">WordPress</span>
-            <span class="tool-pill">Meta Business Suite</span>
-          </div>
-        </div>
-
-        <div class="tool-card">
-          <h4>Creative &amp; Design</h4>
-          <div class="tool-list">
-            <span class="tool-pill">Canva</span>
-          </div>
-        </div>
       </div>
-    </div>
-  </section>
+    </section>
+  </main>
 
-  <!-- Education -->
-  <section id="education">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-tag">Academic Background</span>
-        <h2>Education</h2>
-        <p>Business analytics and commerce foundation supporting data-driven digital marketing decisions.</p>
-      </div>
-
-      <div class="edu-grid">
-        <div class="edu-card">
-          <span class="edu-year">2022 – 2024</span>
-          <h3>Master of Business Administration (MBA)</h3>
-          <p><strong>Specialization:</strong> Marketing &amp; Business Analytics</p>
-          <p>Sri Ramakrishna Engineering College, Coimbatore</p>
+  <!-- ==================== 8. FOOTER / CONTACT SECTION ==================== -->
+  <footer id="contact" class="bg-[#FAFAFA]/70 border-t border-gray-200/80 pt-14 pb-10">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-10 pb-12">
+        <!-- Left Column -->
+        <div class="md:col-span-5">
+          <h2 class="font-heading text-[26px] sm:text-[30px] font-extrabold leading-[1.28] text-[#1A1A1A]">
+            Let's build something<br />
+            meaningful <span class="text-[#F26522]">together.</span>
+          </h2>
+          <div class="w-11 h-[3px] bg-[#F26522] rounded-full mt-2.5 transform -rotate-1"></div>
         </div>
 
-        <div class="edu-card">
-          <span class="edu-year">2019 – 2022</span>
-          <h3>Bachelor of Commerce (B.Com)</h3>
-          <p><strong>Specialization:</strong> Computer Applications</p>
-          <p>K.S. Rangasamy College of Arts and Science, Tiruchengode</p>
-        </div>
-      </div>
-    </div>
-  </section>
+        <!-- Middle Column: Contact Details -->
+        <div class="md:col-span-4 space-y-4">
+          <div class="flex items-center gap-2.5">
+            <a
+              href="mailto:sasibalu.b@gmail.com"
+              class="flex items-center gap-3 text-[14px] font-semibold text-[#1A1A1A] hover:text-[#F26522] transition-colors"
+            >
+              <svg class="w-4 h-4 text-[#1A1A1A] shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="3" y="5" width="18" height="14" rx="2"/>
+                <path d="M3 7l9 6 9-6"/>
+              </svg>
+              <span>sasibalu.b@gmail.com</span>
+            </a>
+            <button
+              onclick="copyEmail()"
+              title="Copy email address"
+              aria-label="Copy email address"
+              class="p-1.5 rounded-lg bg-white border border-gray-200 hover:border-[#F26522] text-[#5A5A5A] hover:text-[#F26522] transition-colors cursor-pointer"
+            >
+              <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="9" y="9" width="13" height="13" rx="2"/>
+                <path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/>
+              </svg>
+            </button>
+          </div>
 
-  <!-- Contact -->
-  <section id="contact">
-    <div class="container">
-      <div class="contact-box">
-        <div>
-          <h2>Let’s Grow Your Search Presence</h2>
-          <p>Looking for a results-driven Digital Marketing Executive for SEO, content strategy, or campaign management? Reach out directly via email, phone, or LinkedIn.</p>
-          <a href="mailto:sasibalu.b@gmail.com" class="btn btn-primary" style="background:#ffffff; color:#5b21b6;">
-            Send an Email
+          <a
+            href="tel:+918610407076"
+            class="flex items-center gap-3 text-[14px] font-semibold text-[#1A1A1A] hover:text-[#F26522] transition-colors"
+          >
+            <svg class="w-4 h-4 text-[#1A1A1A] shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M22 16.92v3a2 2 0 01-2.18 2 19.8 19.8 0 01-8.63-3.07 19.5 19.5 0 01-6-6A19.8 19.8 0 012.12 4.18 2 2 0 014.11 2h3a2 2 0 012 1.72c.12.96.36 1.9.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0122 16.92z"/>
+            </svg>
+            <span>+91 86104 07076</span>
           </a>
+
+          <div class="flex items-center gap-3 text-[14px] font-semibold text-[#1A1A1A]">
+            <svg class="w-4 h-4 text-[#1A1A1A] shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 21s-6-5.33-6-10a6 6 0 1112 0c0 4.67-6 10-6 10z"/>
+              <circle cx="12" cy="11" r="2"/>
+            </svg>
+            <span>Coimbatore, Tamil Nadu, India</span>
+          </div>
         </div>
 
-        <div class="contact-details">
-          <div class="contact-item">
-            <div class="contact-item-left">
-              <span><strong>Email:</strong> sasibalu.b@gmail.com</span>
-            </div>
-            <button class="copy-btn" data-copy="sasibalu.b@gmail.com">Copy</button>
-          </div>
+        <!-- Right Column: Let's Connect -->
+        <div class="md:col-span-3 space-y-3.5">
+          <p class="text-[14px] font-bold text-[#1A1A1A]">Let's Connect</p>
+          <div class="flex items-center gap-3">
+            <!-- LinkedIn -->
+            <a
+              href="https://linkedin.com/in/b-sasi-kumar"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="LinkedIn"
+              title="LinkedIn Profile"
+              class="w-10 h-10 rounded-xl bg-white border border-gray-200 hover:border-[#F26522] hover:text-[#F26522] text-[#1A1A1A] flex items-center justify-center transition-all hover:-translate-y-0.5 shadow-2xs"
+            >
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M6.94 5a2 2 0 11-4-.002 2 2 0 014 .002zM7 8.48H3V21h4V8.48zm6.32 0H9.34V21h3.94v-6.57c0-3.66 4.77-4 4.77 0V21H22v-7.93c0-6.17-7.06-5.94-8.72-2.91l.04-1.68z"/>
+              </svg>
+            </a>
 
-          <div class="contact-item">
-            <div class="contact-item-left">
-              <span><strong>Phone:</strong> +91 8610407076</span>
-            </div>
-            <button class="copy-btn" data-copy="8610407076">Copy</button>
-          </div>
+            <!-- Email -->
+            <a
+              href="mailto:sasibalu.b@gmail.com"
+              aria-label="Email Sasikumar B"
+              title="Send Email"
+              class="w-10 h-10 rounded-xl bg-white border border-gray-200 hover:border-[#F26522] hover:text-[#F26522] text-[#1A1A1A] flex items-center justify-center transition-all hover:-translate-y-0.5 shadow-2xs"
+            >
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M20 4H4a2 2 0 00-2 2v12a2 2 0 002 2h16a2 2 0 002-2V6a2 2 0 00-2-2zm0 4.236l-8 5-8-5V6l8 5 8-5v2.236z"/>
+              </svg>
+            </a>
 
-          <div class="contact-item">
-            <div class="contact-item-left">
-              <span><strong>LinkedIn:</strong> linkedin.com/in/b-sasi-kumar</span>
-            </div>
-            <a href="https://linkedin.com/in/b-sasi-kumar" target="_blank" rel="noopener noreferrer" class="copy-btn">Open</a>
+            <!-- Phone / Direct Call -->
+            <a
+              href="tel:+918610407076"
+              aria-label="Call Sasikumar B"
+              title="Call +91 86104 07076"
+              class="w-10 h-10 rounded-xl bg-white border border-gray-200 hover:border-[#F26522] hover:text-[#F26522] text-[#1A1A1A] flex items-center justify-center transition-all hover:-translate-y-0.5 shadow-2xs"
+            >
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M22 16.92v3a2 2 0 01-2.18 2 19.8 19.8 0 01-8.63-3.07 19.5 19.5 0 01-6-6A19.8 19.8 0 012.12 4.18 2 2 0 014.11 2h3a2 2 0 012 1.72c.12.96.36 1.9.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0122 16.92z"/>
+              </svg>
+            </a>
+
+            <!-- Resume / Download CV Trigger -->
+            <button
+              onclick="downloadCV()"
+              aria-label="Download Resume"
+              title="Download Formatted Resume"
+              class="w-10 h-10 rounded-xl bg-white border border-gray-200 hover:border-[#F26522] hover:text-[#F26522] text-[#1A1A1A] flex items-center justify-center transition-all hover:-translate-y-0.5 shadow-2xs cursor-pointer"
+            >
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/>
+                <path stroke-linecap="round" stroke-linejoin="round" d="M14 2v6h6M12 18v-6M9.5 15.5L12 18l2.5-2.5"/>
+              </svg>
+            </button>
           </div>
         </div>
       </div>
-    </div>
-  </section>
 
-  <footer>
-    <div class="container">
-      <p>&copy; 2026 Sasikumar B. All rights reserved. | Digital Marketing Executive Portfolio</p>
+      <!-- Bottom Copyright -->
+      <div class="pt-6 border-t border-gray-200/60 text-center">
+        <p class="text-[12.5px] text-[#7A7A7A]">
+          © 2026 Sasikumar B. All rights reserved. <span class="text-[#F26522]">🧡</span>
+        </p>
+      </div>
     </div>
   </footer>
 
+  <!-- ==================== MODALS & TOAST ==================== -->
+
+  <!-- 1. Case Study Preview Modal -->
+  <div id="project-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/50 backdrop-blur-xs p-4">
+    <div class="bg-white rounded-3xl max-w-xl w-full p-6 sm:p-8 shadow-2xl border border-gray-100 relative max-h-[90vh] overflow-y-auto">
+      <button
+        onclick="closeModal('project-modal')"
+        aria-label="Close modal"
+        class="absolute top-5 right-5 w-9 h-9 rounded-full bg-gray-100 hover:bg-[#FDF6F2] text-[#1A1A1A] hover:text-[#F26522] flex items-center justify-center transition-colors cursor-pointer"
+      >
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/>
+        </svg>
+      </button>
+
+      <div id="project-modal-badge" class="inline-block px-3 py-1 rounded-full bg-[#FDF6F2] text-[#F26522] text-[12px] font-semibold mb-3">
+        SEO Case Study
+      </div>
+      <h3 id="project-modal-title" class="font-heading text-2xl font-bold text-[#1A1A1A] mb-3">Case Study Title</h3>
+
+      <div class="space-y-4 mb-5">
+        <div class="bg-[#F8F8F8] rounded-2xl p-4">
+          <p class="text-[11.5px] font-bold uppercase tracking-wider text-[#F26522] mb-1">Challenge</p>
+          <p id="project-modal-challenge" class="text-[13.5px] leading-relaxed text-[#5A5A5A]"></p>
+        </div>
+
+        <div class="bg-[#F8F8F8] rounded-2xl p-4">
+          <p class="text-[11.5px] font-bold uppercase tracking-wider text-[#F26522] mb-1.5">Strategy &amp; Execution</p>
+          <ul id="project-modal-strategy" class="space-y-1.5 text-[13.5px] text-[#1A1A1A]"></ul>
+        </div>
+
+        <div class="bg-[#FDF6F2] border border-[#F26522]/20 rounded-2xl p-4">
+          <p class="text-[11.5px] font-bold uppercase tracking-wider text-[#F26522] mb-1">Measurable Impact</p>
+          <p id="project-modal-impact" class="text-[13.5px] font-medium leading-relaxed text-[#1A1A1A]"></p>
+        </div>
+      </div>
+
+      <div class="flex flex-wrap items-center justify-between gap-4">
+        <div id="project-modal-tools" class="flex flex-wrap gap-1.5"></div>
+        <button
+          onclick="closeModal('project-modal'); openContactModal('SEO Audit');"
+          class="inline-flex items-center gap-2 bg-[#F26522] hover:bg-[#DC5514] text-white text-[13.5px] font-semibold px-5 py-2.5 rounded-full transition-colors cursor-pointer"
+        >
+          <span>Discuss Similar Strategy</span>
+          <svg class="w-4 h-4" viewBox="0 0 16 16" fill="none">
+            <path d="M3.333 8h9.334M8.667 4l4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 2. View All Projects Modal -->
+  <div id="all-projects-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/50 backdrop-blur-xs p-4">
+    <div class="bg-white rounded-3xl max-w-2xl w-full p-6 sm:p-8 shadow-2xl border border-gray-100 relative max-h-[88vh] overflow-y-auto">
+      <button
+        onclick="closeModal('all-projects-modal')"
+        aria-label="Close modal"
+        class="absolute top-5 right-5 w-9 h-9 rounded-full bg-gray-100 hover:bg-[#FDF6F2] text-[#1A1A1A] hover:text-[#F26522] flex items-center justify-center transition-colors cursor-pointer"
+      >
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/>
+        </svg>
+      </button>
+
+      <h3 class="font-heading text-2xl font-bold text-[#1A1A1A] accent-stroke mb-6">All Campaigns &amp; SEO Case Studies</h3>
+
+      <div class="space-y-4">
+        <div onclick="closeModal('all-projects-modal'); openProjectModal('eflot');" class="p-4 rounded-2xl bg-[#FAF0EA]/70 border border-[#F3DFD3] hover:border-[#F26522] flex flex-col sm:flex-row sm:items-center justify-between gap-3 cursor-pointer transition-colors">
+          <div>
+            <h4 class="font-heading font-bold text-[#1A1A1A]">Eflot Agency Growth &amp; SEO</h4>
+            <p class="text-[13px] text-[#5A5A5A]">End-to-end On-Page, Technical &amp; Local SEO, press releases, and LinkedIn newsletters.</p>
+          </div>
+          <span class="text-[12px] font-semibold text-[#F26522] shrink-0">GA4 • SE Ranking</span>
+        </div>
+
+        <div onclick="closeModal('all-projects-modal'); openProjectModal('skillfloor');" class="p-4 rounded-2xl bg-[#F8F8F8] border border-gray-200/70 hover:border-[#F26522] flex flex-col sm:flex-row sm:items-center justify-between gap-3 cursor-pointer transition-colors">
+          <div>
+            <h4 class="font-heading font-bold text-[#1A1A1A]">Skillfloor EdTech Organic Scale</h4>
+            <p class="text-[13px] text-[#5A5A5A]">Course landing page SEO, metadata optimization, internal linking &amp; quality backlinks.</p>
+          </div>
+          <span class="text-[12px] font-semibold text-[#F26522] shrink-0">GSC • SEMrush</span>
+        </div>
+
+        <div onclick="closeModal('all-projects-modal'); openProjectModal('localseo');" class="p-4 rounded-2xl bg-[#FAF0EA]/70 border border-[#F3DFD3] hover:border-[#F26522] flex flex-col sm:flex-row sm:items-center justify-between gap-3 cursor-pointer transition-colors">
+          <div>
+            <h4 class="font-heading font-bold text-[#1A1A1A]">Local SEO &amp; GBP Dominance</h4>
+            <p class="text-[13px] text-[#5A5A5A]">Google Business Profile optimization, local citations &amp; high-intent landing pages.</p>
+          </div>
+          <span class="text-[12px] font-semibold text-[#F26522] shrink-0">GBP • Local SEO</span>
+        </div>
+
+        <div class="p-4 rounded-2xl bg-[#F8F8F8] border border-gray-200/70 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div>
+            <h4 class="font-heading font-bold text-[#1A1A1A]">B2B Content &amp; LinkedIn Newsletter Engine</h4>
+            <p class="text-[13px] text-[#5A5A5A]">Editorial SEO blogs, PR syndication, and executive LinkedIn newsletters for brand authority.</p>
+          </div>
+          <span class="text-[12px] font-semibold text-[#F26522] shrink-0">Content • PR</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 3. Let's Talk / Contact Modal with Quick Inquiry Pills -->
+  <div id="contact-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/50 backdrop-blur-xs p-4">
+    <div class="bg-white rounded-3xl max-w-md w-full p-6 sm:p-8 shadow-2xl border border-gray-100 relative">
+      <button
+        onclick="closeModal('contact-modal')"
+        aria-label="Close contact modal"
+        class="absolute top-5 right-5 w-9 h-9 rounded-full bg-gray-100 hover:bg-[#FDF6F2] text-[#1A1A1A] hover:text-[#F26522] flex items-center justify-center transition-colors cursor-pointer"
+      >
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/>
+        </svg>
+      </button>
+
+      <h3 class="font-heading text-2xl font-bold text-[#1A1A1A]">
+        Let's <span class="text-[#F26522]">Talk.</span>
+      </h3>
+      <p class="text-[13.5px] text-[#5A5A5A] mt-1 mb-4">
+        Select a topic or send a message directly to Sasikumar B.
+      </p>
+
+      <!-- Pre-filled Quick Inquiry Pills -->
+      <div class="flex flex-wrap gap-2 mb-4">
+        <button
+          type="button"
+          onclick="selectInquiryTopic('SEO Audit')"
+          class="inquiry-pill px-3.5 py-1.5 rounded-full text-[12px] font-semibold bg-[#FDF6F2] text-[#F26522] border border-[#F26522]/30 hover:bg-[#F26522] hover:text-white transition-colors cursor-pointer"
+        >
+          SEO Audit
+        </button>
+        <button
+          type="button"
+          onclick="selectInquiryTopic('Digital Marketing Role')"
+          class="inquiry-pill px-3.5 py-1.5 rounded-full text-[12px] font-semibold bg-[#F8F8F8] text-[#1A1A1A] border border-gray-200 hover:border-[#F26522] hover:text-[#F26522] transition-colors cursor-pointer"
+        >
+          Digital Marketing Role
+        </button>
+        <button
+          type="button"
+          onclick="selectInquiryTopic('Freelance Campaign')"
+          class="inquiry-pill px-3.5 py-1.5 rounded-full text-[12px] font-semibold bg-[#F8F8F8] text-[#1A1A1A] border border-gray-200 hover:border-[#F26522] hover:text-[#F26522] transition-colors cursor-pointer"
+        >
+          Freelance Campaign
+        </button>
+      </div>
+
+      <form id="contact-form" onsubmit="handleContactSubmit(event)" class="space-y-4">
+        <div>
+          <label class="block text-[12.5px] font-semibold text-[#1A1A1A] mb-1.5">Your Name</label>
+          <input
+            type="text"
+            required
+            placeholder="e.g. Karthik Sundaram"
+            class="w-full px-4 py-2.5 rounded-xl bg-[#F8F8F8] border border-gray-200 focus:border-[#F26522] focus:bg-white focus:outline-none text-[14px] transition-colors"
+          />
+        </div>
+        <div>
+          <label class="block text-[12.5px] font-semibold text-[#1A1A1A] mb-1.5">Email Address</label>
+          <input
+            type="email"
+            required
+            placeholder="karthik@company.com"
+            class="w-full px-4 py-2.5 rounded-xl bg-[#F8F8F8] border border-gray-200 focus:border-[#F26522] focus:bg-white focus:outline-none text-[14px] transition-colors"
+          />
+        </div>
+        <div>
+          <label class="block text-[12.5px] font-semibold text-[#1A1A1A] mb-1.5">Message</label>
+          <textarea
+            id="contact-message"
+            rows="3"
+            required
+            placeholder="Hi Sasikumar, I'd like to discuss an SEO & organic growth strategy..."
+            class="w-full px-4 py-2.5 rounded-xl bg-[#F8F8F8] border border-gray-200 focus:border-[#F26522] focus:bg-white focus:outline-none text-[14px] transition-colors resize-none"
+          ></textarea>
+        </div>
+        <button
+          type="submit"
+          class="w-full bg-[#F26522] hover:bg-[#DC5514] text-white font-semibold text-[14px] py-3 rounded-full transition-colors shadow-sm cursor-pointer"
+        >
+          Send Message
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Notification Toast -->
+  <div
+    id="toast"
+    class="fixed bottom-6 right-6 z-50 hidden items-center gap-2.5 bg-[#1A1A1A] text-white text-[13.5px] font-medium px-5 py-3.5 rounded-2xl shadow-xl border border-white/10"
+  >
+    <span class="w-2.5 h-2.5 rounded-full bg-[#F26522]"></span>
+    <span id="toast-message">Action completed!</span>
+  </div>
+
+  <!-- ==================== INTERACTIVE JAVASCRIPT ==================== -->
   <script>
-    // Mobile menu toggle
-    const mobileToggle = document.getElementById('mobileToggle');
-    const navLinks = document.getElementById('navLinks');
+    // Case Studies Database based on Sasikumar B's Resume
+    const CASE_STUDIES = {
+      eflot: {
+        badge: 'Agency SEO & Brand Visibility',
+        title: 'Eflot Agency Growth & SEO',
+        challenge:
+          'Strengthening agency search visibility in a competitive digital marketing landscape while establishing authoritative brand presence across search engines and LinkedIn.',
+        strategy: [
+          'Executed full-spectrum On-Page, Off-Page, Technical, and Local SEO audits and optimizations.',
+          'Published SEO-friendly blogs, press releases, and LinkedIn newsletters to capture high-intent queries.',
+          'Optimized Google Business Profile (GBP) and built authoritative local citations and backlinks.',
+          'Collaborated directly with developers and content writers to improve site speed, crawlability, and UX.',
+        ],
+        impact:
+          'Improved organic keyword rankings, search impressions, click-through rate (CTR), and qualified inbound organic visibility tracked consistently via GA4, GSC, and SE Ranking.',
+        tools: ['Google Analytics 4', 'Search Console', 'SE Ranking', 'GBP', 'WordPress'],
+      },
+      skillfloor: {
+        badge: 'EdTech Organic Growth',
+        title: 'Skillfloor EdTech Organic Scale',
+        challenge:
+          'Increasing non-branded organic discovery and course landing page conversions for a growing EdTech platform offering career-focused programs.',
+        strategy: [
+          'Conducted deep keyword research and competitor gap analysis across high-demand EdTech courses.',
+          'Optimized course and landing pages with targeted title tags, meta descriptions, internal linking, and image alt attributes.',
+          'Built domain authority through curated directory submissions, social bookmarking, profile creation, and blog outreach.',
+        ],
+        impact:
+          'Expanded organic keyword footprint across priority course pages and boosted search impressions, CTR, and organic learner traffic monitored in Google Search Console and GA4.',
+        tools: ['Google Search Console', 'GA4', 'SEMrush', 'Ahrefs', 'On-Page SEO'],
+      },
+      localseo: {
+        badge: 'Local Search & Conversions',
+        title: 'Local SEO & GBP Dominance',
+        challenge:
+          'Capturing high-converting local search intent and map-pack visibility for regional service queries.',
+        strategy: [
+          'Audited and optimized Google Business Profile listings with structured service categories, posts, and keyword-aligned descriptions.',
+          'Built consistent NAP local citations and localized landing pages tailored for regional search behavior.',
+          'Tracked impression-to-click funnels and ranking shifts using SE Ranking, GA4, and Google Search Console.',
+        ],
+        impact:
+          'Achieved stronger local map-pack visibility, higher profile engagement, and measurable growth in organic clicks and local inquiries.',
+        tools: ['Google Business Profile', 'Local Citations', 'SE Ranking', 'GA4', 'GSC'],
+      },
+    };
 
-    mobileToggle.addEventListener('click', () => {
-      navLinks.classList.toggle('open');
+    // Quick Inquiry Pre-fill Templates
+    const INQUIRY_TEMPLATES = {
+      'SEO Audit':
+        "Hi Sasikumar, I'd like to request a comprehensive Technical & On-Page SEO audit for our website to improve our organic rankings and traffic.",
+      'Digital Marketing Role':
+        "Hi Sasikumar, we reviewed your profile and would love to connect regarding a Digital Marketing Executive / SEO Specialist opportunity.",
+      'Freelance Campaign':
+        "Hi Sasikumar, we're looking for support with an upcoming SEO, Local GBP, and content growth campaign. Are you available to discuss?",
+    };
+
+    // Mobile Menu Toggle
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    const iconOpen = document.getElementById('menu-icon-open');
+    const iconClose = document.getElementById('menu-icon-close');
+
+    mobileMenuBtn.addEventListener('click', () => {
+      const isHidden = mobileMenu.classList.contains('hidden');
+      mobileMenu.classList.toggle('hidden');
+      iconOpen.classList.toggle('hidden', !isHidden);
+      iconClose.classList.toggle('hidden', isHidden);
     });
 
-    navLinks.querySelectorAll('a').forEach(link => {
-      link.addEventListener('click', () => navLinks.classList.remove('open'));
-    });
-
-    // Skills category filtering
-    const filterButtons = document.querySelectorAll('.filter-btn');
-    const skillGroups = document.querySelectorAll('.skill-group');
-
-    filterButtons.forEach(btn => {
-      btn.addEventListener('click', () => {
-        filterButtons.forEach(b => b.classList.remove('active'));
-        btn.classList.add('active');
-
-        const filter = btn.getAttribute('data-filter');
-        skillGroups.forEach(group => {
-          if (filter === 'all' || group.getAttribute('data-category') === filter) {
-            group.classList.remove('hidden');
-          } else {
-            group.classList.add('hidden');
-          }
-        });
+    document.querySelectorAll('.mobile-nav-link').forEach((link) => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.add('hidden');
+        iconOpen.classList.remove('hidden');
+        iconClose.classList.add('hidden');
       });
     });
 
-    // Copy to clipboard buttons
-    document.querySelectorAll('.copy-btn[data-copy]').forEach(btn => {
-      btn.addEventListener('click', () => {
-        const text = btn.getAttribute('data-copy');
-        navigator.clipboard.writeText(text).then(() => {
-          const original = btn.textContent;
-          btn.textContent = 'Copied!';
-          setTimeout(() => {
-            btn.textContent = original;
-          }, 1800);
-        });
+    // Navbar Shadow & Active Link Highlight on Scroll
+    const navbar = document.getElementById('navbar');
+    const sections = document.querySelectorAll('section[id], footer[id]');
+    const navLinks = document.querySelectorAll('.nav-link');
+
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 12) {
+        navbar.classList.add('border-gray-100', 'shadow-2xs');
+      } else {
+        navbar.classList.remove('border-gray-100', 'shadow-2xs');
+      }
+
+      let currentSection = 'home';
+      sections.forEach((sec) => {
+        const top = sec.offsetTop - 130;
+        if (window.scrollY >= top) {
+          currentSection = sec.getAttribute('id');
+        }
+      });
+
+      navLinks.forEach((link) => {
+        const target = link.getAttribute('data-nav');
+        const indicator = link.querySelector('.nav-indicator');
+        if (target === currentSection || (currentSection === 'process' && target === 'experience')) {
+          link.classList.add('text-[#F26522]', 'font-semibold');
+          link.classList.remove('text-[#1A1A1A]');
+          if (indicator) indicator.classList.remove('hidden');
+        } else {
+          link.classList.remove('text-[#F26522]', 'font-semibold');
+          link.classList.add('text-[#1A1A1A]');
+          if (indicator) indicator.classList.add('hidden');
+        }
       });
     });
+
+    // Toggle Extra Skills Panel
+    function toggleExtraSkills() {
+      const panel = document.getElementById('extra-skills-panel');
+      const label = document.getElementById('more-skills-label');
+      const isHidden = panel.classList.contains('hidden');
+      panel.classList.toggle('hidden');
+      label.textContent = isHidden ? 'Less' : 'More';
+    }
+
+    // Open Case Study Modal
+    function openProjectModal(key) {
+      const data = CASE_STUDIES[key];
+      if (!data) return;
+
+      document.getElementById('project-modal-badge').textContent = data.badge;
+      document.getElementById('project-modal-title').textContent = data.title;
+      document.getElementById('project-modal-challenge').textContent = data.challenge;
+      document.getElementById('project-modal-impact').textContent = data.impact;
+
+      const strategyList = document.getElementById('project-modal-strategy');
+      strategyList.innerHTML = data.strategy
+        .map(
+          (item) =>
+            `<li class="flex items-start gap-2"><span class="text-[#F26522] font-bold">•</span><span>${item}</span></li>`
+        )
+        .join('');
+
+      const toolsWrap = document.getElementById('project-modal-tools');
+      toolsWrap.innerHTML = data.tools
+        .map(
+          (t) =>
+            `<span class="px-3 py-1 rounded-lg bg-[#FDF6F2] text-[#F26522] text-[12px] font-semibold">${t}</span>`
+        )
+        .join('');
+
+      showModal('project-modal');
+    }
+
+    function openAllProjectsModal() {
+      showModal('all-projects-modal');
+    }
+
+    function openContactModal(presetTopic) {
+      showModal('contact-modal');
+      if (presetTopic) {
+        selectInquiryTopic(presetTopic);
+      }
+    }
+
+    function selectInquiryTopic(topic) {
+      const textarea = document.getElementById('contact-message');
+      if (INQUIRY_TEMPLATES[topic]) {
+        textarea.value = INQUIRY_TEMPLATES[topic];
+      }
+      document.querySelectorAll('.inquiry-pill').forEach((btn) => {
+        if (btn.textContent.trim() === topic) {
+          btn.classList.remove('bg-[#F8F8F8]', 'text-[#1A1A1A]', 'border-gray-200');
+          btn.classList.add('bg-[#F26522]', 'text-white', 'border-[#F26522]');
+        } else {
+          btn.classList.remove('bg-[#F26522]', 'text-white', 'border-[#F26522]');
+          btn.classList.add('bg-[#F8F8F8]', 'text-[#1A1A1A]', 'border-gray-200');
+        }
+      });
+    }
+
+    function showModal(id) {
+      const modal = document.getElementById(id);
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeModal(id) {
+      const modal = document.getElementById(id);
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+      document.body.style.overflow = '';
+    }
+
+    // Close modals when clicking backdrop
+    ['project-modal', 'all-projects-modal', 'contact-modal'].forEach((id) => {
+      document.getElementById(id).addEventListener('click', (e) => {
+        if (e.target.id === id) closeModal(id);
+      });
+    });
+
+    // Contact Form Submission
+    function handleContactSubmit(e) {
+      e.preventDefault();
+      closeModal('contact-modal');
+      e.target.reset();
+      showToast('Thanks! Your message has been sent to Sasikumar B.');
+    }
+
+    // Copy Email Helper (with iFrame-safe execCommand fallback)
+    function copyEmail() {
+      const email = 'sasibalu.b@gmail.com';
+      const tempInput = document.createElement('input');
+      tempInput.value = email;
+      document.body.appendChild(tempInput);
+      tempInput.select();
+      try {
+        document.execCommand('copy');
+        showToast('Copied sasibalu.b@gmail.com to clipboard!');
+      } catch (err) {
+        showToast('Email: sasibalu.b@gmail.com');
+      }
+      document.body.removeChild(tempInput);
+    }
+
+    // Download Formatted Printable Resume HTML for Sasikumar B
+    function downloadCV() {
+      const resumeHTML = `<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<title>Sasikumar B — Digital Marketing Executive Resume</title>
+<style>
+  body { font-family: 'Segoe UI', Arial, sans-serif; color: #1A1A1A; max-width: 800px; margin: 36px auto; padding: 0 24px; line-height: 1.55; }
+  .header { border-bottom: 3px solid #F26522; padding-bottom: 14px; margin-bottom: 20px; display: flex; justify-content: space-between; align-items: flex-end; flex-wrap: wrap; gap: 12px; }
+  h1 { margin: 0; font-size: 28px; letter-spacing: -0.5px; }
+  .role { color: #F26522; font-weight: 700; font-size: 15px; margin-top: 2px; }
+  .contact { font-size: 13px; color: #4A4A4A; text-align: right; }
+  h2 { font-size: 14px; text-transform: uppercase; letter-spacing: 0.8px; color: #F26522; border-bottom: 1px solid #ECECEC; padding-bottom: 4px; margin-top: 22px; margin-bottom: 10px; }
+  p, li { font-size: 13.5px; color: #333; margin: 4px 0; }
+  ul { padding-left: 18px; margin: 6px 0; }
+  .job-header { display: flex; justify-content: space-between; font-weight: 700; font-size: 14px; margin-top: 10px; }
+  .job-sub { font-size: 13px; color: #F26522; font-weight: 600; }
+  @media print { body { margin: 0; } }
+</style>
+</head>
+<body>
+  <div class="header">
+    <div>
+      <h1>SASIKUMAR B</h1>
+      <div class="role">Digital Marketing Executive &amp; SEO Specialist</div>
+    </div>
+    <div class="contact">
+      sasibalu.b@gmail.com | +91 86104 07076<br/>
+      linkedin.com/in/b-sasi-kumar | Coimbatore, Tamil Nadu, India
+    </div>
+  </div>
+
+  <h2>Professional Summary</h2>
+  <p>A Digital Marketing professional with 2 years of experience planning and executing digital marketing strategies to improve online visibility and business growth. Experienced in SEO, content marketing, local SEO, website optimization, Google Business Profile management, and digital marketing campaigns. Skilled in keyword research, content optimization, performance analysis, and creating user-focused digital experiences.</p>
+
+  <h2>Key Achievements</h2>
+  <ul>
+    <li>Managed end-to-end SEO activities, including On-Page, Off-Page, Technical, and Local SEO</li>
+    <li>Improved website visibility through keyword optimization and content enhancements</li>
+    <li>Optimized Google Business Profile and implemented Local SEO strategies</li>
+    <li>Created SEO-friendly blogs, landing pages, press releases, and LinkedIn newsletters</li>
+    <li>Monitored website performance and SEO growth using analytics and reporting tools</li>
+  </ul>
+
+  <h2>Professional Experience</h2>
+  <div class="job-header">
+    <span>Digital Marketing Executive — Eflot - Digital Marketing Agency</span>
+    <span>May 2025 – July 2026</span>
+  </div>
+  <div class="job-sub">Project: Eflot</div>
+  <ul>
+    <li>Plan and execute SEO strategies, including On-Page SEO, Off-Page SEO, Technical SEO, and Local SEO to improve organic rankings and website visibility</li>
+    <li>Perform keyword research, technical SEO audits, website optimization, content optimization, and competitor analysis</li>
+    <li>Manage backlink building, Google Business Profile optimization, local citations, press releases, and LinkedIn newsletters</li>
+    <li>Monitor website performance, keyword rankings, impressions, clicks, CTR, and organic traffic using Google Analytics 4, Google Search Console, and SE Ranking</li>
+    <li>Work closely with content writers and developers to implement SEO best practices and improve UX</li>
+  </ul>
+
+  <div class="job-header">
+    <span>Digital Marketing Intern — Eflot - Digital Marketing Agency</span>
+    <span>August 2024 – April 2025</span>
+  </div>
+  <div class="job-sub">Project: Skillfloor (EdTech Platform)</div>
+  <ul>
+    <li>Learned and implemented SEO fundamentals through live projects, including keyword research, On-Page SEO, and Off-Page SEO</li>
+    <li>Optimized course pages and landing pages using title tags, meta descriptions, internal linking, image optimization, and content optimization</li>
+    <li>Built quality backlinks through directory submissions, social bookmarking, profile creation, and blog submissions</li>
+    <li>Monitored website performance using Google Search Console and Google Analytics</li>
+  </ul>
+
+  <h2>Education</h2>
+  <div class="job-header">
+    <span>Master of Business Administration (MBA) – Marketing &amp; Business Analytics</span>
+    <span>2022 – 2024</span>
+  </div>
+  <p>Sri Ramakrishna Engineering College, Coimbatore</p>
+  <div class="job-header">
+    <span>Bachelor of Commerce (B.Com) – Computer Applications</span>
+    <span>2019 – 2022</span>
+  </div>
+  <p>K.S. Rangasamy College of Arts and Science, Tiruchengode</p>
+
+  <h2>Core Skills &amp; Tools</h2>
+  <p><strong>SEO &amp; Content:</strong> On-Page, Off-Page, Technical &amp; Local SEO, Keyword Research, Website Audits, Link Building, Google Business Profile, SEO Blogs, Landing Pages, Press Releases, LinkedIn Newsletters</p>
+  <p><strong>Tools &amp; Platforms:</strong> Google Analytics 4 (GA4), Google Search Console, SE Ranking, SEMrush, Ahrefs, Moz, Screaming Frog, WordPress, Google Ads, Meta Ads, Meta Business Suite, Canva, ChatGPT, Claude, Gemini</p>
+  <p><strong>Languages:</strong> Tamil (Native Proficiency), English (Professional Proficiency)</p>
+</body>
+</html>`;
+
+      const blob = new Blob([resumeHTML], { type: 'text/html;charset=utf-8' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = 'Sasikumar_B_Digital_Marketing_Resume.html';
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+      showToast('Downloaded Sasikumar_B_Digital_Marketing_Resume.html!');
+    }
+
+    // Toast Notification
+    function showToast(message) {
+      const toast = document.getElementById('toast');
+      document.getElementById('toast-message').textContent = message;
+      toast.classList.remove('hidden');
+      toast.classList.add('flex');
+      setTimeout(() => {
+        toast.classList.add('hidden');
+        toast.classList.remove('flex');
+      }, 3400);
+    }
   </script>
 </body>
 </html>
